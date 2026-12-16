@@ -34,6 +34,8 @@ export type MotionLeadContent = {
   };
   tools: { eyebrow: string; titleA: string; titleB: string; skills: Pair[] };
   contact: { titleA: string; titleB: string; location: string; availability: string };
+  // Diseño editorial (láminas): textos cortos de la portada, métricas y encabezados
+  ed: { folio: string; role: string; yearsLabel: string; reel: string; metricsTitle: string; metrics: Pair[]; processTitle: string; contactKicker: string };
 };
 
 const corporateIds = ['tvQ7fljLNfw', 'cNuj1_v5Vt0', 'ZjX3qNHVltw', 'ZLNtisQpGIQ'];
@@ -129,6 +131,23 @@ export const mlEs: MotionLeadContent = {
       ['Edición y producción', 'CapCut Pro, Final Cut Pro, Tricaster (REMI), OBS y NDI. Equipo propio: cámara Sony FX30, DJI Osmo y micrófonos inalámbricos DJI.'],
       ['Inteligencia artificial', 'ChatGPT, Claude, Google Flow y Higgsfield para ideación, guiones, organización y producción de contenidos.'],
     ],
+  },
+  ed: {
+    folio: 'Portafolio 2026',
+    role: 'Productor y realizador audiovisual · Motion graphics',
+    yearsLabel: 'años en producción audiovisual',
+    reel: 'Reel',
+    metricsTitle: 'Métricas',
+    metrics: [
+      ['15+', 'Años en producción audiovisual'],
+      ['5', 'Años en televisión (TV Azteca)'],
+      ['6', 'Noticieros estatales al aire con producción remota (REMI)'],
+      ['20+', 'Editores capacitados'],
+      ['20+', 'Notas revisadas por turno'],
+      ['−70 %', 'Errores de edición (aprox., bitácoras internas)'],
+    ],
+    processTitle: 'Proceso',
+    contactKicker: 'Contacto',
   },
   contact: { titleA: 'TRABAJEMOS', titleB: 'JUNTOS.', location: 'Guadalajara, Jal.', availability: 'Disponible de inmediato · Presencial o híbrido en Guadalajara' },
 };
@@ -226,6 +245,23 @@ export const mlEn: MotionLeadContent = {
       ['Editing & production', 'CapCut Pro, Final Cut Pro, Tricaster (REMI), OBS and NDI. My own kit: Sony FX30 camera, DJI Osmo and DJI wireless mics.'],
       ['Artificial intelligence', 'ChatGPT, Claude, Google Flow and Higgsfield for ideation, scripting, organization and content production.'],
     ],
+  },
+  ed: {
+    folio: 'Portfolio 2026',
+    role: 'Audiovisual producer & director · Motion graphics',
+    yearsLabel: 'years in audiovisual production',
+    reel: 'Reel',
+    metricsTitle: 'Metrics',
+    metrics: [
+      ['15+', 'Years in audiovisual production'],
+      ['5', 'Years in television (TV Azteca)'],
+      ['6', 'State newscasts on air through remote production (REMI)'],
+      ['20+', 'Editors trained'],
+      ['20+', 'Stories reviewed per shift'],
+      ['−70%', 'Editing errors (approx., internal logs)'],
+    ],
+    processTitle: 'Process',
+    contactKicker: 'Contact',
   },
   contact: { titleA: "LET'S WORK", titleB: 'TOGETHER.', location: 'Guadalajara, Mexico', availability: 'Available immediately · On-site or hybrid in Guadalajara' },
 };

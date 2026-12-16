@@ -46,8 +46,8 @@ export function OrbitReel({ items, wide = false, aria, labels }: {
       card.style.zIndex = String(Math.round(depth * 100));
       card.style.filter = `brightness(${0.35 + 0.65 * depth}) saturate(${0.4 + 0.6 * depth})`;
       card.style.opacity = String(0.5 + 0.5 * depth);
-      card.style.borderColor = `rgba(255,77,0,${0.15 + 0.85 * glow})`;
-      card.style.boxShadow = `0 30px 70px rgba(0,0,0,.55), 0 0 ${50 * glow}px rgba(255,77,0,${0.2 * glow})`;
+      card.style.borderColor = `rgba(var(--orbit-rgb,255,77,0),${0.15 + 0.85 * glow})`;
+      card.style.boxShadow = `0 30px 70px rgba(0,0,0,.55), 0 0 ${50 * glow}px rgba(var(--orbit-rgb,255,77,0),${0.2 * glow})`;
     });
   }, [n, wide]);
 
