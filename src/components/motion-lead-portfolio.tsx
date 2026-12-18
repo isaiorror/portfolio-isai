@@ -48,10 +48,6 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
     <section id="ml-field" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.field.eyebrow}</p><h2 className="edit-title"><Lines a={c.field.titleA} b={c.field.titleB}/></h2></Reveal>
       <article className="edit-background edit-field-assignment">
-        <div className="edit-assignment-media"><Image src="/VARIAS%20CANCUN.jpeg" alt={t.tv.costaPhotoAlt} width={1000} height={700}/></div>
-        <div><p className="eyebrow">{t.tv.costaEyebrow}</p><h3>{c.field.costaRole}</h3>{t.tv.costaBody.map((p) => <p key={p}>{p}</p>)}</div>
-      </article>
-      <article className="edit-background edit-field-assignment">
         <div className="edit-assignment-media"><Image src="/FOTO%20TLAJ.jpg" alt={t.tlajtoli.photoAlt} width={1000} height={700}/><Video src="/tlajtoali-video.mp4" label="Tlajtoli 2026 / Reel" t={t}/></div>
         <div><p className="eyebrow">{c.field.tlajtoliEyebrow}</p><h3>{t.tlajtoli.heading}</h3><p>{t.tlajtoli.body}</p></div>
       </article>
@@ -61,7 +57,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
 
     <section id="ml-motion" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.motion.eyebrow}</p><h2 className="edit-title"><Lines a={c.motion.titleA} b={c.motion.titleB}/></h2><p className="edit-summary">{c.motion.summary}</p></Reveal>
-      <OrbitReel wide items={[{ src: '/cortinilla-01.mp4', label: c.motion.labels[0], sub: c.motion.clipSub }, { src: '/cortinilla-02.mp4', label: c.motion.labels[1], sub: c.motion.clipSub }, { src: '/tricaster_2_web.mp4', label: c.lead.videoLabel, sub: c.motion.tricasterSub }, { src: '/kantunilkin_2_web.mp4', label: t.tv.costaLabel, sub: c.field.costaRole }]} aria={c.motion.orbitAria} labels={c.orbit} />
+      <OrbitReel wide items={[{ src: '/cortinilla-01.mp4', label: c.motion.labels[0], sub: c.motion.clipSub }, { src: '/cortinilla-02.mp4', label: c.motion.labels[1], sub: c.motion.clipSub }, { src: '/tricaster_2_web.mp4', label: c.lead.videoLabel, sub: c.motion.tricasterSub }, { src: '/kantunilkin_2_web.mp4', label: t.tv.costaEyebrow, sub: t.tv.costaBody.join(' ') }]} aria={c.motion.orbitAria} labels={c.orbit} />
       <Cards items={c.motion.skills}/>
       <div className="tag-list"><span>After Effects</span><span>Premiere Pro</span><span>Illustrator</span><span>Photoshop</span><span>Audition</span></div>
     </div></section>
