@@ -68,7 +68,7 @@ export const mlEs: MotionLeadContent = {
     statsAria: 'Cifras de coordinación y liderazgo',
     stats: [
       { value: 20, suffix: '+', label: 'Editores capacitados en TV Azteca', tags: ['Capacitación', 'Videotutoriales', 'Control de calidad'] },
-      { value: 6, suffix: '', label: 'Noticieros estatales al aire apoyados de producción remota', tags: ['REMI', 'Tricaster', 'En vivo'] },
+      { value: 6, suffix: '', label: 'Noticieros estatales al aire apoyados de producción remota', tags: ['REMI', 'Tricaster', 'Producción de noticieros en vivo'] },
       { value: 15, suffix: '+ años', label: 'De producción audiovisual, edición y motion graphics', tags: ['Producción', 'Edición', 'Motion graphics'] },
     ],
     eyebrow: '02 / Coordinación y liderazgo',
@@ -194,7 +194,7 @@ export const mlEn: MotionLeadContent = {
     statsAria: 'Coordination and leadership figures',
     stats: [
       { value: 20, suffix: '+', label: 'Editors trained at TV Azteca', tags: ['Training', 'Video tutorials', 'Quality control'] },
-      { value: 6, suffix: '', label: 'State newscasts on air, supported through remote production', tags: ['REMI', 'Tricaster', 'Live'] },
+      { value: 6, suffix: '', label: 'State newscasts on air, supported through remote production', tags: ['REMI', 'Tricaster', 'Live newscast production'] },
       { value: 15, suffix: '+ years', label: 'In audiovisual production, editing and motion graphics', tags: ['Production', 'Editing', 'Motion graphics'] },
     ],
     eyebrow: '02 / Coordination & leadership',
