@@ -71,3 +71,22 @@ export function LeadStats({ stats, aria }: { stats: Stat[]; aria: string }) {
     </div>
   );
 }
+
+// "15+ años" del inicio: misma entrada que las cifras (máscara + conteo + línea naranja).
+export function HeroYears({ value, suffix, label }: { value: number; suffix: string; label: string }) {
+  const ref = useRef<HTMLParagraphElement>(null);
+  const inView = useInView(ref, { once: true, amount: 0.5 });
+  const reduce = useReducedMotion();
+  const go = inView || !!reduce;
+  return (
+    <p ref={ref} className="ml-hero-years">
+      <span className="ml-stats-mask">
+        <motion.strong initial={reduce ? false : { y: "105%" }} animate={go ? { y: "0%" } : undefined} transition={{ duration: 0.7, delay: 0.2, ease }}>
+          {reduce ? value : <Counter to={value} start={go} delay={0.2} />}{suffix}
+        </motion.strong>
+      </span>
+      <motion.span className="ml-stats-line" aria-hidden="true" initial={reduce ? false : { scaleX: 0 }} animate={go ? { scaleX: 1 } : undefined} transition={{ duration: 0.6, delay: 0.55, ease }} />
+      <motion.span className="ml-hero-years-label" initial={reduce ? false : { opacity: 0, y: 8 }} animate={go ? { opacity: 1, y: 0 } : undefined} transition={{ duration: 0.5, delay: 0.7 }}>{label}</motion.span>
+    </p>
+  );
+}

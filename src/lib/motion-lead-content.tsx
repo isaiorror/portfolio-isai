@@ -19,7 +19,7 @@ export type MotionLeadContent = {
   downloadCv: string;
   heroLabels: { pause: string; play: string; soundOn: string; soundOff: string };
   orbit: { open: string; youtube: string; soundOn: string; soundOff: string; prev: string; next: string; play: string };
-  hero: { srTitle: string; intro: string; tools: string[]; toolsAria: string; availability: string };
+  hero: { srTitle: string; years: { value: number; suffix: string; label: string }; intro: string; tools: string[]; toolsAria: string; availability: string };
   proof: Pair[];
   campaigns: { eyebrow: string; titleA: string; titleB: string; orbitAria: string; aroLabel: string; aroSub: string; hubwellBody: string; festaLabel: string; festaSub: string; summary: string; hubwellLabel: string; hubwellSub: string; aalatamSub: string };
   lead: {
@@ -57,6 +57,7 @@ export const mlEs: MotionLeadContent = {
   orbit: { open: 'Abrir video ↗', youtube: 'Ver en YouTube ↗', soundOn: 'Activar sonido', soundOff: 'Silenciar', prev: 'Video anterior', next: 'Video siguiente', play: 'Reproducir' },
   hero: {
     srTitle: 'Isaí Rodríguez Ortega. Motion graphics y video: edición no lineal, producción en campo, IA + workflow, broadcast en vivo y motion graphics.',
+    years: { value: 15, suffix: '+ años', label: 'de experiencia en producción audiovisual, edición y motion graphics' },
     intro: capcutEs.hero.intro,
     tools: [...tools, 'IA aplicada'],
     toolsAria: 'Herramientas',
@@ -69,7 +70,7 @@ export const mlEs: MotionLeadContent = {
     stats: [
       { value: 20, suffix: '+', label: 'Editores capacitados en TV Azteca', tags: ['Capacitación', 'Videotutoriales', 'Control de calidad'] },
       { value: 6, suffix: '', label: 'Noticieros estatales al aire apoyados de producción remota', tags: ['REMI', 'Tricaster', 'Producción de noticieros en vivo'] },
-      { value: 15, suffix: '+ años', label: 'De producción audiovisual, edición y motion graphics', tags: ['Producción', 'Edición', 'Motion graphics'] },
+      { value: 5, suffix: ' años', label: 'En TV Azteca (feb 2021 – ago 2026), de editor a productor de noticias locales', tags: ['Edición', 'Producción de noticias', 'Broadcast'] },
     ],
     eyebrow: '02 / Coordinación y liderazgo',
     titleA: 'Equipos que entregan',
@@ -179,6 +180,7 @@ export const mlEn: MotionLeadContent = {
   orbit: { open: 'Open video ↗', youtube: 'Watch on YouTube ↗', soundOn: 'Turn sound on', soundOff: 'Mute', prev: 'Previous video', next: 'Next video', play: 'Play' },
   hero: {
     srTitle: 'Isaí Rodríguez Ortega. Motion graphics and video: non-linear editing, field production, AI + workflow, live broadcast and motion graphics.',
+    years: { value: 15, suffix: '+ years', label: 'of experience in audiovisual production, editing and motion graphics' },
     intro: 'Audiovisual producer and director. I create digital content and motion graphics for campaigns and social media, with experience leading teams and reviewing the visual and technical quality of every production.',
     tools: [...tools, 'Applied AI'],
     toolsAria: 'Tools',
@@ -195,7 +197,7 @@ export const mlEn: MotionLeadContent = {
     stats: [
       { value: 20, suffix: '+', label: 'Editors trained at TV Azteca', tags: ['Training', 'Video tutorials', 'Quality control'] },
       { value: 6, suffix: '', label: 'State newscasts on air, supported through remote production', tags: ['REMI', 'Tricaster', 'Live newscast production'] },
-      { value: 15, suffix: '+ years', label: 'In audiovisual production, editing and motion graphics', tags: ['Production', 'Editing', 'Motion graphics'] },
+      { value: 5, suffix: ' years', label: 'At TV Azteca (Feb 2021 – Aug 2026), from editor to local news producer', tags: ['Editing', 'News production', 'Broadcast'] },
     ],
     eyebrow: '02 / Coordination & leadership',
     titleA: 'Teams that deliver',

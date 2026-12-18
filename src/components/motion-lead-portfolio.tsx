@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Reveal } from '@/components/reveal';
 import { HeroMotion } from '@/components/hero-motion';
-import { LeadStats } from '@/components/lead-stats';
+import { HeroYears, LeadStats } from '@/components/lead-stats';
 import { OrbitReel } from '@/components/orbit-reel';
 import { Video } from '@/components/editing-portfolio';
 import type { MotionLeadContent } from '@/lib/motion-lead-content';
@@ -28,7 +28,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
     <section id="ml-top" className="edit-hero ml-hero">
       <HeroMotion base={c.heroBase} pauseLabel={c.heroLabels.pause} playLabel={c.heroLabels.play} soundOnLabel={c.heroLabels.soundOn} soundOffLabel={c.heroLabels.soundOff} />
       <div className="edit-hero-copy ml-hero-copy">
-        <div><h1 className="sr-only">{c.hero.srTitle}</h1><p className="edit-intro">{c.hero.intro}</p><ul className="ml-hero-tools" aria-label={c.hero.toolsAria}>{c.hero.tools.map((tool) => <li key={tool}>{tool}</li>)}</ul></div>
+        <div><h1 className="sr-only">{c.hero.srTitle}</h1><HeroYears {...c.hero.years} /><p className="edit-intro">{c.hero.intro}</p><ul className="ml-hero-tools" aria-label={c.hero.toolsAria}>{c.hero.tools.map((tool) => <li key={tool}>{tool}</li>)}</ul></div>
         <div><div className="hero-actions"><a className="button primary" href={c.cv} download>{c.downloadCv}</a></div><p className="edit-availability">{c.hero.availability}</p></div>
       </div>
     </section>
