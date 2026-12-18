@@ -247,7 +247,7 @@ c.drawString(MAIN_X, 20, "Isaí Rodríguez Ortega  ·  Productor y realizador au
 # ---------- Columna lateral ----------
 sw = SIDE_R - SIDE_X
 y = H - HEADER_H - 26
-y = section(c, "Realización", SIDE_X, y)
+y = section(c, "Producción", SIDE_X, y)
 for title, body in [
     ("Preproducción", "Presupuesto, guion, props y planeación del rodaje: equipo, tiempos y necesidades técnicas."),
     ("Rodaje", "Cámara Sony FX30 (S-Log3) y DJI Osmo, iluminación y audio directo con micrófonos inalámbricos DJI."),
@@ -266,7 +266,7 @@ y = section(c, "Herramientas", SIDE_X, y)
 for title, items in [
     ("Adobe", ["Premiere Pro", "After Effects", "Photoshop", "Illustrator", "Audition", "Media Encoder"]),
     ("Edición", ["CapCut Pro", "Final Cut Pro"]),
-    ("Producción", ["Sony FX30", "DJI Osmo", "Micrófonos DJI", "Tricaster (REMI)", "NDI", "OBS"]),
+    ("Equipo", ["Sony FX30", "DJI Osmo", "Micrófonos DJI", "Tricaster (REMI)", "NDI", "OBS"]),
     ("Inteligencia artificial", ["Higgsfield", "Google Flow", "ChatGPT", "Claude"]),
 ]:
     c.setFillColor(INK)
