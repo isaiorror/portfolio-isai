@@ -43,8 +43,6 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
       <LeadStats stats={c.lead.stats} aria={c.lead.statsAria} />
       <div className="edit-background"><Video src="/tricaster_2_web.mp4" label={c.lead.videoLabel} t={t}/><div><h3>TV Azteca / CNP Jalisco</h3><p className="eyebrow">{c.lead.dates}</p>
         <ul className="ml-list">{c.lead.bullets.map((b, i) => <li key={i}>{b}</li>)}</ul></div></div>
-      <h3 className="ml-subtitle">{c.lead.workflowTitle}</h3>
-      <ol className="edit-workflow ml-workflow">{c.lead.workflow.map(([title, copy], i) => <li key={title}><span>{String(i + 1).padStart(2, '0')}</span><h3>{title}</h3><p>{copy}</p></li>)}</ol>
     </div></section>
 
     <section id="ml-field" className="section"><div className="section-inner">
