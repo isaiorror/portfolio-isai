@@ -98,3 +98,4 @@
 @media(prefers-reduced-motion:reduce){.ml-stats-rec i{animation:none}}
 .ml-hero-years{margin:0 0 18px}.ml-hero-years .ml-stats-mask{display:block}.ml-hero-years strong{display:block;font-size:clamp(2.6rem,4.4vw,4rem);line-height:1;font-weight:800;letter-spacing:-.05em;text-transform:uppercase;color:var(--paper);font-variant-numeric:tabular-nums}
 .ml-hero-years .ml-stats-line{width:120px;margin:10px 0 10px}.ml-hero-years-label{display:block;font:600 11px/1.5 var(--font-geist-mono),monospace;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.ml-lead-azteca{margin-top:50px;max-width:860px}.ml-lead-azteca h3{font-size:clamp(1.8rem,3vw,3rem);line-height:1.15;letter-spacing:-.04em;margin:10px 0 12px}.ml-lead-azteca li{color:var(--muted)}

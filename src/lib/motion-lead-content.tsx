@@ -28,7 +28,7 @@ export type MotionLeadContent = {
     bullets: ReactNode[]; workflowTitle: string; workflow: Pair[];
   };
   field: { eyebrow: string; titleA: string; titleB: string; costaRole: string; tlajtoliEyebrow: string; shootTitle: string; shoot: Pair[] };
-  motion: { eyebrow: string; titleA: string; titleB: string; summary: string; labels: Pair; skills: Pair[] };
+  motion: { eyebrow: string; titleA: string; titleB: string; summary: string; labels: Pair; clipSub: string; tricasterSub: string; orbitAria: string; skills: Pair[] };
   corporate: {
     eyebrow: string; titleA: string; titleB: string; summary: string; orbitAria: string;
     items: { id: string; client: string; kind: string; role: string }[];
@@ -110,6 +110,9 @@ export const mlEs: MotionLeadContent = {
     titleA: 'Movimiento con',
     titleB: 'intención.',
     labels: ['Motion / Cortinilla 01', 'Motion / Cortinilla 02'],
+    clipSub: 'Cortinilla y transición animada',
+    tricasterSub: 'Noticieros estatales en vivo con REMI',
+    orbitAria: 'Cortinillas animadas y producción con Tricaster',
     summary: 'Cortinillas y transiciones animadas. Cada pieza tiene que leerse rápido, sostener la identidad y dar ritmo a la edición.',
     skills: [
       ['Animación y texto', 'Texto animado, keyframes, máscaras, tracking, overlays y transiciones.'],
@@ -237,6 +240,9 @@ export const mlEn: MotionLeadContent = {
     titleA: 'Motion with',
     titleB: 'intent.',
     labels: ['Motion / Bumper 01', 'Motion / Bumper 02'],
+    clipSub: 'Animated bumper and transition',
+    tricasterSub: 'State newscasts live with REMI',
+    orbitAria: 'Animated bumpers and Tricaster production',
     summary: 'Animated bumpers and transitions. Every piece has to read fast, hold the brand identity and give the edit its rhythm.',
     skills: [
       ['Animation & type', 'Animated text, keyframes, masks, tracking, overlays and transitions.'],
