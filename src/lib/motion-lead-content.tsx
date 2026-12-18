@@ -33,7 +33,7 @@ export type MotionLeadContent = {
     eyebrow: string; titleA: string; titleB: string; summary: string; orbitAria: string;
     items: { id: string; client: string; kind: string; role: string }[];
   };
-  tools: { eyebrow: string; titleA: string; titleB: string; skills: Pair[]; ai: { eyebrow: string; title: string; body: string; label: string } };
+  tools: { eyebrow: string; titleA: string; titleB: string; skills: Pair[]; chips: Pair[]; chipsAria: string; chipsHint: string; ai: { eyebrow: string; title: string; body: string; label: string } };
   contact: { titleA: string; titleB: string; location: string; availability: string };
   // Diseño editorial (láminas): textos cortos de la portada, métricas y encabezados
   ed: { folio: string; role: string; yearsLabel: string; reel: string; metricsTitle: string; metrics: Pair[]; processTitle: string; contactKicker: string };
@@ -144,6 +144,21 @@ export const mlEs: MotionLeadContent = {
       ['Adobe', 'After Effects (motion graphics), Premiere Pro, Illustrator, Photoshop y Audition.'],
       ['Edición y producción', 'CapCut Pro, Final Cut Pro, Tricaster (REMI), OBS y NDI. Equipo propio: cámara Sony FX30, DJI Osmo y micrófonos inalámbricos DJI.'],
       ['Inteligencia artificial', 'ChatGPT, Claude, Google Flow y Higgsfield para ideación, guiones, organización y producción de contenidos.'],
+    ],
+    chipsAria: 'Software y herramientas: pasa el cursor o toca para ver la descripción',
+    chipsHint: 'Pasa el cursor o toca un botón',
+    chips: [
+      ['After Effects', 'Motion graphics, tipografía cinética, máscaras, tracking y plantillas .mogrt.'],
+      ['Premiere Pro', 'Edición no lineal de piezas largas y cortas, audio, subtítulos y color básico con Lumetri.'],
+      ['Illustrator', 'Logos, íconos y gráficos vectoriales listos para animar.'],
+      ['Photoshop', 'Retoque, miniaturas y capas preparadas para animación en 16:9 y 9:16.'],
+      ['Audition', 'Limpieza de voz, mezcla y niveles de audio para entrega.'],
+      ['Tricaster', 'Configuración y operación en producción remota (REMI) de noticieros en vivo.'],
+      ['OBS', 'Transmisiones en vivo y grabación de pantalla para tutoriales y eventos.'],
+      ['CapCut Pro', 'Reels 9:16 rápidos para redes: subtítulos, ritmo y tendencias.'],
+      ['NDI', 'Señales de video por red entre equipos para producción en vivo.'],
+      ['Higgsfield', 'Video e imagen con IA generativa para campañas y piezas de acción.'],
+      ['Google Flow', 'Escenas y tomas generadas con IA, integradas en la edición final.'],
     ],
     ai: {
       eyebrow: 'Video con IA / 2026',
@@ -277,6 +292,21 @@ export const mlEn: MotionLeadContent = {
       ['Adobe', 'After Effects (motion graphics), Premiere Pro, Illustrator, Photoshop and Audition.'],
       ['Editing & production', 'CapCut Pro, Final Cut Pro, Tricaster (REMI), OBS and NDI. My own kit: Sony FX30 camera, DJI Osmo and DJI wireless mics.'],
       ['Artificial intelligence', 'ChatGPT, Claude, Google Flow and Higgsfield for ideation, scripting, organization and content production.'],
+    ],
+    chipsAria: 'Software and tools: hover or tap to see the description',
+    chipsHint: 'Hover or tap a button',
+    chips: [
+      ['After Effects', 'Motion graphics, kinetic type, masks, tracking and .mogrt templates.'],
+      ['Premiere Pro', 'Non-linear editing for long and short pieces, audio, captions and basic Lumetri color.'],
+      ['Illustrator', 'Logos, icons and vector graphics ready to animate.'],
+      ['Photoshop', 'Retouching, thumbnails and layered files prepared for 16:9 and 9:16 animation.'],
+      ['Audition', 'Voice cleanup, mixing and delivery-ready audio levels.'],
+      ['Tricaster', 'Setup and operation for remote production (REMI) of live newscasts.'],
+      ['OBS', 'Live streams and screen recording for tutorials and events.'],
+      ['CapCut Pro', 'Fast 9:16 social reels: captions, pacing and trends.'],
+      ['NDI', 'Video signals over the network between machines for live production.'],
+      ['Higgsfield', 'Generative AI video and images for campaigns and action pieces.'],
+      ['Google Flow', 'AI-generated scenes and shots, integrated into the final edit.'],
     ],
     ai: {
       eyebrow: 'AI video / 2026',

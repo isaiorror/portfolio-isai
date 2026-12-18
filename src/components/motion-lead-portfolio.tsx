@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Reveal } from '@/components/reveal';
 import { HeroMotion } from '@/components/hero-motion';
 import { HeroYears, LeadStats } from '@/components/lead-stats';
+import { ToolChips } from '@/components/tool-chips';
 import { OrbitReel } from '@/components/orbit-reel';
 import type { MotionLeadContent } from '@/lib/motion-lead-content';
 
@@ -56,7 +57,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
       <Cards items={c.tools.skills}/>
       <h3 className="ml-subtitle">Motion graphics</h3>
       <Cards items={c.motion.skills}/>
-      <div className="tag-list"><span>After Effects</span><span>Premiere Pro</span><span>Illustrator</span><span>Photoshop</span><span>Audition</span></div>
+      <ToolChips items={c.tools.chips} aria={c.tools.chipsAria} hint={c.tools.chipsHint} />
     </div></section>
 
     <footer id="ml-contact" className="contact-section"><div className="section-inner contact-layout"><div><h2><Lines a={c.contact.titleA} b={c.contact.titleB}/></h2></div><div className="contact-details"><h3>Isaí Rodríguez Ortega</h3><p>{c.contact.location}<br/>{c.contact.availability}</p><a href="mailto:orror.isai@outlook.com">orror.isai@outlook.com</a><a href="https://www.linkedin.com/in/iro/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a className="button primary" href={c.cv} download>{c.downloadCv}</a></div></div><div className="footer-line"><span>© {new Date().getFullYear()}</span><Link href={c.alt.href} hrefLang={c.lang === 'es' ? 'en' : 'es'}>{c.alt.footer}</Link></div></footer>
