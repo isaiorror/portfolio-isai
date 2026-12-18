@@ -106,7 +106,7 @@ export const mlEs: MotionLeadContent = {
     ],
   },
   motion: {
-    eyebrow: '04 / Motion graphics',
+    eyebrow: '03 / Motion graphics',
     titleA: 'Movimiento con',
     titleB: 'intención.',
     labels: ['Motion / Cortinilla 01', 'Motion / Cortinilla 02'],
@@ -121,7 +121,7 @@ export const mlEs: MotionLeadContent = {
     ],
   },
   corporate: {
-    eyebrow: '05 / Video corporativo e institucional',
+    eyebrow: '04 / Video corporativo, eventos y rodaje',
     titleA: 'Del guion',
     titleB: 'a la pantalla.',
     summary: 'Proyectos para marcas e instituciones, de la idea a la entrega final.',
@@ -134,7 +134,7 @@ export const mlEs: MotionLeadContent = {
     ].map(([kind, role], i) => ({ id: corporateIds[i], client: clients[i], kind, role })),
   },
   tools: {
-    eyebrow: '06 / Herramientas e IA',
+    eyebrow: '05 / Herramientas e IA',
     titleA: 'Las herramientas',
     titleB: 'correctas para cada pieza.',
     skills: [
@@ -236,7 +236,7 @@ export const mlEn: MotionLeadContent = {
     ],
   },
   motion: {
-    eyebrow: '04 / Motion graphics',
+    eyebrow: '03 / Motion graphics',
     titleA: 'Motion with',
     titleB: 'intent.',
     labels: ['Motion / Bumper 01', 'Motion / Bumper 02'],
@@ -251,7 +251,7 @@ export const mlEn: MotionLeadContent = {
     ],
   },
   corporate: {
-    eyebrow: '05 / Corporate & institutional video',
+    eyebrow: '04 / Corporate video, events & shoots',
     titleA: 'From script',
     titleB: 'to screen.',
     summary: 'Projects for brands and institutions, from the first idea to final delivery.',
@@ -264,7 +264,7 @@ export const mlEn: MotionLeadContent = {
     ].map(([kind, role], i) => ({ id: corporateIds[i], client: clients[i], kind, role })),
   },
   tools: {
-    eyebrow: '06 / Tools & AI',
+    eyebrow: '05 / Tools & AI',
     titleA: 'The right tools',
     titleB: 'for every piece.',
     skills: [

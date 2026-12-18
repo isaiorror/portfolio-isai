@@ -21,7 +21,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
   const { t } = c;
   return <main className="edit-portfolio ml-portfolio site-shell" lang={c.lang}>
     <a href="#ml-motion" className="skip-link">{c.skip}</a>
-    <header className="site-header"><nav aria-label={c.navAria}><a href="#ml-campaigns">{c.nav.campaigns}</a><a href="#ml-lead">{c.nav.lead}</a><a href="#ml-field">{c.nav.field}</a><a href="#ml-motion">{c.nav.motion}</a><a href="#ml-tools">{c.nav.tools}</a><a href="#ml-contact">{c.nav.contact}</a></nav><Link className="edit-lang" href={c.alt.href} hrefLang={c.lang === 'es' ? 'en' : 'es'} aria-label={c.alt.aria}>{c.alt.label}</Link><a className="edit-cv" href={c.cv} download>{c.downloadCv} ↗</a></header>
+    <header className="site-header"><nav aria-label={c.navAria}><a href="#ml-campaigns">{c.nav.campaigns}</a><a href="#ml-lead">{c.nav.lead}</a><a href="#ml-motion">{c.nav.motion}</a><a href="#ml-tools">{c.nav.tools}</a><a href="#ml-contact">{c.nav.contact}</a></nav><Link className="edit-lang" href={c.alt.href} hrefLang={c.lang === 'es' ? 'en' : 'es'} aria-label={c.alt.aria}>{c.alt.label}</Link><a className="edit-cv" href={c.cv} download>{c.downloadCv} ↗</a></header>
 
     <section id="ml-top" className="edit-hero ml-hero">
       <HeroMotion base={c.heroBase} pauseLabel={c.heroLabels.pause} playLabel={c.heroLabels.play} soundOnLabel={c.heroLabels.soundOn} soundOffLabel={c.heroLabels.soundOff} />
@@ -43,12 +43,6 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
         <ul className="ml-list">{c.lead.bullets.map((b, i) => <li key={i}>{b}</li>)}</ul></div>
     </div></section>
 
-    <section id="ml-field" className="section"><div className="section-inner">
-      <Reveal><p className="eyebrow">{c.field.eyebrow}</p><h2 className="edit-title"><Lines a={c.field.titleA} b={c.field.titleB}/></h2></Reveal>
-      <h3 className="ml-subtitle">{c.field.shootTitle}</h3>
-      <Cards items={c.field.shoot}/>
-    </div></section>
-
     <section id="ml-motion" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.motion.eyebrow}</p><h2 className="edit-title"><Lines a={c.motion.titleA} b={c.motion.titleB}/></h2><p className="edit-summary">{c.motion.summary}</p></Reveal>
       <OrbitReel wide items={[{ src: '/tricaster_2_web.mp4', label: c.lead.videoLabel, sub: c.motion.tricasterSub }, { src: '/kantunilkin_2_web.mp4', label: t.tv.costaEyebrow, sub: t.tv.costaBody.join(' ') }, { src: '/cortinilla-01.mp4', label: c.motion.labels[0], sub: c.motion.clipSub }, { src: '/cortinilla-02.mp4', label: c.motion.labels[1], sub: c.motion.clipSub }]} aria={c.motion.orbitAria} labels={c.orbit} />
@@ -59,6 +53,8 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
     <section id="ml-corporate" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.corporate.eyebrow}</p><h2 className="edit-title"><Lines a={c.corporate.titleA} b={c.corporate.titleB}/></h2><p className="edit-summary">{c.corporate.summary}</p></Reveal>
       <OrbitReel wide items={[{ src: '/tlajtoali-video.mp4', label: c.field.tlajtoliEyebrow, sub: t.tlajtoli.body }, ...c.corporate.items.map((v) => ({ youtube: v.id, label: v.client, sub: `${v.kind} · ${v.role}` }))]} aria={c.corporate.orbitAria} labels={c.orbit} />
+      <h3 className="ml-subtitle">{c.field.shootTitle}</h3>
+      <Cards items={c.field.shoot}/>
     </div></section>
 
     <section id="ml-tools" className="section"><div className="section-inner">
