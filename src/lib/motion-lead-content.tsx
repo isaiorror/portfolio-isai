@@ -62,7 +62,7 @@ export const mlEs: MotionLeadContent = {
     availability: capcutEs.hero.availability,
   },
   proof: capcutEs.proof,
-  campaigns: { eyebrow: '01 / Campañas y redes', titleA: 'Marcas en formato', titleB: 'vertical.', orbitAria: 'Videos verticales para campañas y redes', aroLabel: 'Aro aéreo / Reel de espectáculo', aroSub: 'Grabación, edición y postproducción' },
+  campaigns: { eyebrow: '01 / Campañas y redes', titleA: 'Marcas en formato', titleB: 'vertical.', orbitAria: 'Videos verticales para campañas y redes', aroLabel: 'Aro aéreo / Reel para cliente de artes aéreas', aroSub: 'Grabación, edición y postproducción · Diciembre 2026' },
   lead: {
     eyebrow: '02 / Coordinación y liderazgo',
     titleA: 'Equipos que entregan',
@@ -176,7 +176,7 @@ export const mlEn: MotionLeadContent = {
     ['6', 'State newscasts on air, supported through remote production'],
     ['15+ years', 'In audiovisual production, editing and motion graphics'],
   ],
-  campaigns: { eyebrow: '01 / Campaigns & social', titleA: 'Brands in', titleB: 'vertical format.', orbitAria: 'Vertical videos for campaigns and social media', aroLabel: 'Aerial hoop / Show reel', aroSub: 'Filming, editing & post-production' },
+  campaigns: { eyebrow: '01 / Campaigns & social', titleA: 'Brands in', titleB: 'vertical format.', orbitAria: 'Vertical videos for campaigns and social media', aroLabel: 'Aerial hoop / Reel for an aerial arts client', aroSub: 'Filming, editing & post-production · December 2026' },
   lead: {
     eyebrow: '02 / Coordination & leadership',
     titleA: 'Teams that deliver',
