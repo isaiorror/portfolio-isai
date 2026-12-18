@@ -14,10 +14,6 @@ function Lines({ a, b }: { a: string; b: string }) {
   return <>{a}<br/>{b}</>;
 }
 
-function Cards({ items }: { items: [string, string][] }) {
-  return <div className="edit-skills">{items.map(([title, copy]) => <div key={title}><h3>{title}</h3><p>{copy}</p></div>)}</div>;
-}
-
 export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
   const { t } = c;
   return <main className="edit-portfolio ml-portfolio site-shell" lang={c.lang}>
@@ -48,8 +44,6 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
     <section id="ml-corporate" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.corporate.eyebrow}</p><h2 className="edit-title"><Lines a={c.corporate.titleA} b={c.corporate.titleB}/></h2><p className="edit-summary">{c.corporate.summary}</p></Reveal>
       <OrbitReel wide items={[{ src: '/tlajtoali-video.mp4', label: c.field.tlajtoliEyebrow, sub: t.tlajtoli.body }, ...c.corporate.items.map((v) => ({ youtube: v.id, label: v.client, sub: `${v.kind} · ${v.role}` }))]} aria={c.corporate.orbitAria} labels={c.orbit} />
-      <h3 className="ml-subtitle">{c.field.shootTitle}</h3>
-      <Cards items={c.field.shoot}/>
     </div></section>
 
     <section id="ml-tools" className="section"><div className="section-inner">

@@ -64,7 +64,7 @@ export const mlEs: MotionLeadContent = {
     availability: capcutEs.hero.availability,
   },
   proof: capcutEs.proof,
-  campaigns: { eyebrow: '01 / Campañas y redes', titleA: 'Marcas en formato', titleB: 'vertical.', orbitAria: 'Videos verticales para campañas y redes', aroLabel: 'Aro aéreo / Reel para cliente de artes aéreas', aroSub: 'Grabación, edición y postproducción en Adobe Premiere y After Effects · Diciembre 2026', hubwellBody: 'Reels verticales 9:16 para Instagram y Facebook, editados en CapCut Pro desde septiembre de 2026. La cuenta pide de 15 a 20 videos al mes, repartidos entre dos editores; a la fecha he entregado 8. Abajo, una edición seleccionada.', festaLabel: 'La Festa / Piñatas navideñas', festaSub: 'Reel publicitario 9:16 para posadas', summary: 'Reels verticales 9:16 para marcas y clientes en Instagram, Facebook y Meta: de la grabación a la edición final.', hubwellLabel: 'HUBWELL Logistics / Reel para Instagram', hubwellSub: 'Producción y edición en CapCut Pro · 2026', aalatamSub: 'Grabación y edición en CapCut' },
+  campaigns: { eyebrow: '01 / Campañas y redes', titleA: 'Marcas en formato', titleB: 'vertical.', orbitAria: 'Videos verticales para campañas y redes', aroLabel: 'Aro aéreo / Reel para cliente de artes aéreas', aroSub: 'Grabado con cámara Sony FX30; edición y postproducción en Adobe Premiere y After Effects · Diciembre 2026', hubwellBody: 'Reels verticales 9:16 para Instagram y Facebook, editados en CapCut Pro desde septiembre de 2026. La cuenta pide de 15 a 20 videos al mes, repartidos entre dos editores; a la fecha he entregado 8. Abajo, una edición seleccionada.', festaLabel: 'La Festa / Piñatas navideñas', festaSub: 'Reel publicitario 9:16 para posadas · Preproducción: guion y planeación del rodaje (equipo, tiempos y necesidades técnicas)', summary: 'Reels verticales 9:16 para marcas y clientes en Instagram, Facebook y Meta: de la grabación a la edición final.', hubwellLabel: 'HUBWELL Logistics / Reel para Instagram', hubwellSub: 'Grabación con Sony FX30, iluminación básica y audio directo con micrófonos inalámbricos DJI; edición en CapCut Pro · 2026', aalatamSub: 'Preproducción (guion y planeación del rodaje), grabación y edición en CapCut' },
   lead: {
     statsAria: 'Cifras de coordinación y liderazgo',
     stats: [
@@ -110,7 +110,7 @@ export const mlEs: MotionLeadContent = {
     titleA: 'Movimiento con',
     titleB: 'intención.',
     labels: ['Motion / Cortinilla 01', 'Motion / Cortinilla 02'],
-    clipSub: 'Cortinilla animada que separa bloques y sostiene la retención: un respiro visual que reengancha a la audiencia antes de la siguiente nota, sin romper la identidad del programa.',
+    clipSub: 'Cortinilla animada que separa bloques y sostiene la retención: un respiro visual que reengancha a la audiencia antes de la siguiente nota, sin romper la identidad del programa. En postproducción: montaje, corrección de color básica, mezcla de audio y exportación para aire.',
     tricasterLabel: 'TV Azteca / Tricaster y REMI',
     tricasterSub: 'Configuré el Tricaster y operé la producción remota (REMI) de noticieros estatales en vivo desde Guadalajara: fuentes, gráficos, pautas comerciales y salida al aire a tiempo.',
     costaLabel: 'Costa Maya / Cuando el proyecto sale del estudio',
@@ -217,7 +217,7 @@ export const mlEn: MotionLeadContent = {
     ['6', 'State newscasts on air, supported through remote production'],
     ['15+ years', 'In audiovisual production, editing and motion graphics'],
   ],
-  campaigns: { eyebrow: '01 / Campaigns & social', titleA: 'Brands in', titleB: 'vertical format.', orbitAria: 'Vertical videos for campaigns and social media', aroLabel: 'Aerial hoop / Reel for an aerial arts client', aroSub: 'Filming, editing & post-production in Adobe Premiere and After Effects · December 2026', hubwellBody: 'Vertical 9:16 Reels for Instagram and Facebook, edited in CapCut Pro since September 2026. The account calls for 15–20 videos a month, shared between two editors; 8 delivered by me so far. One selected edit is shown below.', festaLabel: 'La Festa / Christmas piñatas', festaSub: '9:16 promo reel for the posada season', summary: 'Vertical 9:16 reels for brands and clients on Instagram, Facebook and Meta: from filming to the final edit.', hubwellLabel: 'HUBWELL Logistics / Instagram reel', hubwellSub: 'Production & editing in CapCut Pro · 2026', aalatamSub: 'Filming & editing in CapCut' },
+  campaigns: { eyebrow: '01 / Campaigns & social', titleA: 'Brands in', titleB: 'vertical format.', orbitAria: 'Vertical videos for campaigns and social media', aroLabel: 'Aerial hoop / Reel for an aerial arts client', aroSub: 'Shot on a Sony FX30; editing & post-production in Adobe Premiere and After Effects · December 2026', hubwellBody: 'Vertical 9:16 Reels for Instagram and Facebook, edited in CapCut Pro since September 2026. The account calls for 15–20 videos a month, shared between two editors; 8 delivered by me so far. One selected edit is shown below.', festaLabel: 'La Festa / Christmas piñatas', festaSub: '9:16 promo reel for the posada season · Pre-production: script and shoot planning (crew, schedule and technical needs)', summary: 'Vertical 9:16 reels for brands and clients on Instagram, Facebook and Meta: from filming to the final edit.', hubwellLabel: 'HUBWELL Logistics / Instagram reel', hubwellSub: 'Shot on a Sony FX30 with basic lighting and location sound on DJI wireless mics; edited in CapCut Pro · 2026', aalatamSub: 'Pre-production (script and shoot planning), filming & editing in CapCut' },
   lead: {
     statsAria: 'Coordination and leadership figures',
     stats: [
@@ -263,7 +263,7 @@ export const mlEn: MotionLeadContent = {
     titleA: 'Motion with',
     titleB: 'intent.',
     labels: ['Motion / Bumper 01', 'Motion / Bumper 02'],
-    clipSub: 'Animated bumper that separates segments and holds retention: a visual breather that re-hooks the audience before the next story, without breaking the show identity.',
+    clipSub: 'Animated bumper that separates segments and holds retention: a visual breather that re-hooks the audience before the next story, without breaking the show identity. In post: editing, basic color correction, audio mixing and on-air exports.',
     tricasterLabel: 'TV Azteca / Tricaster & REMI',
     tricasterSub: 'I set up the Tricaster and ran remote production (REMI) for live state newscasts from Guadalajara: sources, graphics, ad breaks and on-time air.',
     costaLabel: 'Costa Maya / When the project leaves the studio',
