@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Reveal } from '@/components/reveal';
 import { HeroMotion } from '@/components/hero-motion';
+import { LeadStats } from '@/components/lead-stats';
 import { OrbitReel } from '@/components/orbit-reel';
 import { Video } from '@/components/editing-portfolio';
 import type { MotionLeadContent } from '@/lib/motion-lead-content';
@@ -31,7 +32,6 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
         <div><div className="hero-actions"><a className="button primary" href={c.cv} download>{c.downloadCv}</a></div><p className="edit-availability">{c.hero.availability}</p></div>
       </div>
     </section>
-    <div className="edit-proof">{c.proof.map(([value, label]) => <div key={value}><strong>{value}</strong><span>{label}</span></div>)}</div>
 
     <section id="ml-campaigns" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.campaigns.eyebrow}</p><h2 className="edit-title"><Lines a={c.campaigns.titleA} b={c.campaigns.titleB}/></h2><p className="edit-summary">{c.campaigns.summary}</p></Reveal>
@@ -40,6 +40,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
 
     <section id="ml-lead" className="section ml-lead"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.lead.eyebrow}</p><h2 className="edit-title"><Lines a={c.lead.titleA} b={c.lead.titleB}/></h2><p className="edit-summary">{c.lead.summary}</p></Reveal>
+      <LeadStats stats={c.lead.stats} aria={c.lead.statsAria} />
       <div className="edit-background"><Video src="/tricaster_2_web.mp4" label={c.lead.videoLabel} t={t}/><div><h3>TV Azteca / CNP Jalisco</h3><p className="eyebrow">{c.lead.dates}</p>
         <ul className="ml-list">{c.lead.bullets.map((b, i) => <li key={i}>{b}</li>)}</ul></div></div>
       <h3 className="ml-subtitle">{c.lead.workflowTitle}</h3>

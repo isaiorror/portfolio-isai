@@ -77,3 +77,22 @@
 .orbit--wide .orbit-ring{top:80%;height:110px}
 #ml-corporate .orbit{margin-top:40px}
 @media(max-width:700px){.orbit--wide .orbit-stage{height:min(360px,75vw)}.orbit--wide .orbit-card{width:78vw}.orbit--wide .orbit-ring{top:82%;height:60px}}
+/* Cifras animadas de Coordinación y liderazgo (estilo del video del hero) */
+.ml-stats{position:relative;margin:50px 0 10px;padding:46px 40px 40px;background:#0a0d10}
+.ml-stats-corner{position:absolute;width:18px;height:18px;border-color:rgba(255,255,255,.55);border-style:solid;border-width:0}
+.ml-stats-corner.tl{top:0;left:0;border-top-width:1px;border-left-width:1px}.ml-stats-corner.tr{top:0;right:0;border-top-width:1px;border-right-width:1px}
+.ml-stats-corner.bl{bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}.ml-stats-corner.br{bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
+.ml-stats-bar{position:absolute;top:16px;left:40px;right:40px;display:flex;justify-content:space-between;font:600 10px/1 var(--font-geist-mono),monospace;letter-spacing:.1em;color:rgba(255,255,255,.7)}
+.ml-stats-rec{display:flex;align-items:center;gap:7px}.ml-stats-rec i{width:7px;height:7px;border-radius:50%;background:var(--orange);animation:ml-rec 1.2s steps(2,start) infinite}
+@keyframes ml-rec{to{visibility:hidden}}
+.ml-stats-list{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.ml-stats-index{display:flex;align-items:center;gap:10px;margin:0 0 14px;font:600 10px/1 var(--font-geist-mono),monospace;letter-spacing:.1em;color:var(--orange)}
+.ml-stats-index span{display:flex;gap:3px}.ml-stats-index i{display:block;width:12px;height:2px;background:var(--orange)}
+.ml-stats-mask{overflow:hidden;padding-bottom:4px}
+.ml-stats-mask strong{display:block;font-size:clamp(3rem,5.4vw,5.2rem);line-height:1;font-weight:800;letter-spacing:-.05em;text-transform:uppercase;color:var(--paper);font-variant-numeric:tabular-nums}
+.ml-stats-line{display:block;height:3px;width:62%;margin:10px 0 16px;background:var(--orange);transform-origin:left}
+.ml-stats-label{margin:0;color:var(--muted);font-size:14px;max-width:320px}
+.ml-stats-tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;padding:0}
+.ml-stats-tags li{border:1px solid rgba(255,255,255,.35);padding:6px 9px;font:600 10px/1 var(--font-geist-mono),monospace;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.82)}
+@media(max-width:800px){.ml-stats{padding:46px 22px 28px}.ml-stats-bar{left:22px;right:22px}.ml-stats-list{grid-template-columns:1fr;gap:34px}}
+@media(prefers-reduced-motion:reduce){.ml-stats-rec i{animation:none}}
