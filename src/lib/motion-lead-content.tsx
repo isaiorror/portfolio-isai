@@ -21,7 +21,7 @@ export type MotionLeadContent = {
   orbit: { open: string; youtube: string; soundOn: string; soundOff: string; prev: string; next: string; play: string };
   hero: { srTitle: string; intro: string; tools: string[]; toolsAria: string; availability: string };
   proof: Pair[];
-  campaigns: { eyebrow: string; titleA: string; titleB: string; orbitAria: string; aroLabel: string; aroSub: string; hubwellBody: string; festaLabel: string; festaSub: string };
+  campaigns: { eyebrow: string; titleA: string; titleB: string; orbitAria: string; aroLabel: string; aroSub: string; hubwellBody: string; festaLabel: string; festaSub: string; summary: string; hubwellLabel: string; hubwellSub: string; aalatamSub: string };
   lead: {
     eyebrow: string; titleA: string; titleB: string; summary: string; videoLabel: string; dates: string;
     bullets: ReactNode[]; workflowTitle: string; workflow: Pair[];
@@ -62,7 +62,7 @@ export const mlEs: MotionLeadContent = {
     availability: capcutEs.hero.availability,
   },
   proof: capcutEs.proof,
-  campaigns: { eyebrow: '01 / Campañas y redes', titleA: 'Marcas en formato', titleB: 'vertical.', orbitAria: 'Videos verticales para campañas y redes', aroLabel: 'Aro aéreo / Reel para cliente de artes aéreas', aroSub: 'Grabación, edición y postproducción · Diciembre 2026', hubwellBody: 'Reels verticales 9:16 para Instagram y Facebook, editados en CapCut Pro desde septiembre de 2026. La cuenta pide de 15 a 20 videos al mes, repartidos entre dos editores; a la fecha he entregado 8. Abajo, una edición seleccionada.', festaLabel: 'La Festa / Piñatas navideñas', festaSub: 'Reel publicitario 9:16 para posadas' },
+  campaigns: { eyebrow: '01 / Campañas y redes', titleA: 'Marcas en formato', titleB: 'vertical.', orbitAria: 'Videos verticales para campañas y redes', aroLabel: 'Aro aéreo / Reel para cliente de artes aéreas', aroSub: 'Grabación, edición y postproducción · Diciembre 2026', hubwellBody: 'Reels verticales 9:16 para Instagram y Facebook, editados en CapCut Pro desde septiembre de 2026. La cuenta pide de 15 a 20 videos al mes, repartidos entre dos editores; a la fecha he entregado 8. Abajo, una edición seleccionada.', festaLabel: 'La Festa / Piñatas navideñas', festaSub: 'Reel publicitario 9:16 para posadas', summary: 'Reels verticales 9:16 para marcas y clientes en Instagram, Facebook y Meta: de la grabación a la edición final.', hubwellLabel: 'HUBWELL Logistics / Reel para Instagram', hubwellSub: 'Producción y edición en CapCut Pro · 2026', aalatamSub: 'Grabación y edición en CapCut' },
   lead: {
     eyebrow: '02 / Coordinación y liderazgo',
     titleA: 'Equipos que entregan',
@@ -182,7 +182,7 @@ export const mlEn: MotionLeadContent = {
     ['6', 'State newscasts on air, supported through remote production'],
     ['15+ years', 'In audiovisual production, editing and motion graphics'],
   ],
-  campaigns: { eyebrow: '01 / Campaigns & social', titleA: 'Brands in', titleB: 'vertical format.', orbitAria: 'Vertical videos for campaigns and social media', aroLabel: 'Aerial hoop / Reel for an aerial arts client', aroSub: 'Filming, editing & post-production · December 2026', hubwellBody: 'Vertical 9:16 Reels for Instagram and Facebook, edited in CapCut Pro since September 2026. The account calls for 15–20 videos a month, shared between two editors; 8 delivered by me so far. One selected edit is shown below.', festaLabel: 'La Festa / Christmas piñatas', festaSub: '9:16 promo reel for the posada season' },
+  campaigns: { eyebrow: '01 / Campaigns & social', titleA: 'Brands in', titleB: 'vertical format.', orbitAria: 'Vertical videos for campaigns and social media', aroLabel: 'Aerial hoop / Reel for an aerial arts client', aroSub: 'Filming, editing & post-production · December 2026', hubwellBody: 'Vertical 9:16 Reels for Instagram and Facebook, edited in CapCut Pro since September 2026. The account calls for 15–20 videos a month, shared between two editors; 8 delivered by me so far. One selected edit is shown below.', festaLabel: 'La Festa / Christmas piñatas', festaSub: '9:16 promo reel for the posada season', summary: 'Vertical 9:16 reels for brands and clients on Instagram, Facebook and Meta: from filming to the final edit.', hubwellLabel: 'HUBWELL Logistics / Instagram reel', hubwellSub: 'Production & editing in CapCut Pro · 2026', aalatamSub: 'Filming & editing in CapCut' },
   lead: {
     eyebrow: '02 / Coordination & leadership',
     titleA: 'Teams that deliver',
