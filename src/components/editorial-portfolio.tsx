@@ -100,7 +100,7 @@ export function EditorialPortfolio({ c }: { c: MotionLeadContent }) {
         <article id="hubwell" className="ed-case">
           <p className="ed-kicker">{t.hubwell.eyebrow}</p>
           <h3>{t.hubwell.titleA} {t.hubwell.titleB}</h3>
-          <p>{t.hubwell.body} <a className="ed-link" href="https://www.instagram.com/hubwell.mx/reels/" target="_blank" rel="noreferrer">{t.hubwell.instagram}</a></p>
+          <p>{c.campaigns.hubwellBody} <a className="ed-link" href="https://www.instagram.com/hubwell.mx/reels/" target="_blank" rel="noreferrer">{t.hubwell.instagram}</a></p>
           <dl className="ed-facts">{t.hubwell.facts.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}</dl>
           <ul className="ed-chips">{t.hubwell.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
         </article>
@@ -111,7 +111,7 @@ export function EditorialPortfolio({ c }: { c: MotionLeadContent }) {
           <dl className="ed-facts">{t.aalatam.facts.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}</dl>
         </article>
       </div>
-      <div className="ed-orbit"><OrbitReel items={[...['/hubwell-01.mp4', '/hubwell-02.mp4', '/hubwell_3.mov'].map((src, i) => ({ src, label: t.hubwell.labels[i] })), { src: '/AALATAM%20V4.mp4', label: t.aalatam.label }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel, sub: c.campaigns.aroSub }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
+      <div className="ed-orbit"><OrbitReel items={[{ src: '/ia-accion.mp4', label: c.tools.ai.label, sub: c.tools.ai.title }, { src: '/lafesta-posada.mp4', label: c.campaigns.festaLabel, sub: c.campaigns.festaSub }, { src: '/hubwell_3.mov', label: t.hubwell.labels[2] }, { src: '/AALATAM%20V4.mp4', label: t.aalatam.label }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel, sub: c.campaigns.aroSub }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
     </Sheet>
 
     {/* 02 Coordinación */}
