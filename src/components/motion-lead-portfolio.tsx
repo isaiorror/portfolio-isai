@@ -45,7 +45,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
 
     <section id="ml-motion" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.motion.eyebrow}</p><h2 className="edit-title"><Lines a={c.motion.titleA} b={c.motion.titleB}/></h2><p className="edit-summary">{c.motion.summary}</p></Reveal>
-      <OrbitReel wide items={[{ src: '/tricaster_2_web.mp4', label: c.lead.videoLabel, sub: c.motion.tricasterSub }, { src: '/kantunilkin_2_web.mp4', label: t.tv.costaEyebrow, sub: t.tv.costaBody.join(' ') }, { src: '/cortinilla-01.mp4', label: c.motion.labels[0], sub: c.motion.clipSub }, { src: '/cortinilla-02.mp4', label: c.motion.labels[1], sub: c.motion.clipSub }]} aria={c.motion.orbitAria} labels={c.orbit} />
+      <OrbitReel wide items={[{ src: '/tricaster_2_web.mp4', label: c.motion.tricasterLabel, sub: c.motion.tricasterSub }, { src: '/kantunilkin_2_web.mp4', label: c.motion.costaLabel, sub: c.motion.costaSub }, { src: '/cortinilla-01.mp4', label: c.motion.labels[0], sub: c.motion.clipSub }, { src: '/cortinilla-02.mp4', label: c.motion.labels[1], sub: c.motion.clipSub }]} aria={c.motion.orbitAria} labels={c.orbit} />
       <Cards items={c.motion.skills}/>
       <div className="tag-list"><span>After Effects</span><span>Premiere Pro</span><span>Illustrator</span><span>Photoshop</span><span>Audition</span></div>
     </div></section>

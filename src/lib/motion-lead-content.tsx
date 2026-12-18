@@ -28,7 +28,7 @@ export type MotionLeadContent = {
     bullets: ReactNode[]; workflowTitle: string; workflow: Pair[];
   };
   field: { eyebrow: string; titleA: string; titleB: string; costaRole: string; tlajtoliEyebrow: string; shootTitle: string; shoot: Pair[] };
-  motion: { eyebrow: string; titleA: string; titleB: string; summary: string; labels: Pair; clipSub: string; tricasterSub: string; orbitAria: string; skills: Pair[] };
+  motion: { eyebrow: string; titleA: string; titleB: string; summary: string; labels: Pair; clipSub: string; tricasterLabel: string; tricasterSub: string; costaLabel: string; costaSub: string; orbitAria: string; skills: Pair[] };
   corporate: {
     eyebrow: string; titleA: string; titleB: string; summary: string; orbitAria: string;
     items: { id: string; client: string; kind: string; role: string }[];
@@ -110,8 +110,11 @@ export const mlEs: MotionLeadContent = {
     titleA: 'Movimiento con',
     titleB: 'intención.',
     labels: ['Motion / Cortinilla 01', 'Motion / Cortinilla 02'],
-    clipSub: 'Cortinilla y transición animada',
-    tricasterSub: 'Noticieros estatales en vivo con REMI',
+    clipSub: 'Cortinilla animada que separa bloques y sostiene la retención: un respiro visual que reengancha a la audiencia antes de la siguiente nota, sin romper la identidad del programa.',
+    tricasterLabel: 'TV Azteca / Tricaster y REMI',
+    tricasterSub: 'Configuré el Tricaster y operé la producción remota (REMI) de noticieros estatales en vivo desde Guadalajara: fuentes, gráficos, pautas comerciales y salida al aire a tiempo.',
+    costaLabel: 'Costa Maya / Cuando el proyecto sale del estudio',
+    costaSub: 'Seis semanas de rodaje por 11 municipios de Quintana Roo para TV Azteca (2023). Grabé, edité piezas informativas y promocionales y seleccioné cerca de dos horas de B-roll, resolviendo en campo lo que en estudio se da por hecho.',
     orbitAria: 'Cortinillas animadas y producción con Tricaster',
     summary: 'Cortinillas y transiciones animadas. Cada pieza tiene que leerse rápido, sostener la identidad y dar ritmo a la edición.',
     skills: [
@@ -240,8 +243,11 @@ export const mlEn: MotionLeadContent = {
     titleA: 'Motion with',
     titleB: 'intent.',
     labels: ['Motion / Bumper 01', 'Motion / Bumper 02'],
-    clipSub: 'Animated bumper and transition',
-    tricasterSub: 'State newscasts live with REMI',
+    clipSub: 'Animated bumper that separates segments and holds retention: a visual breather that re-hooks the audience before the next story, without breaking the show identity.',
+    tricasterLabel: 'TV Azteca / Tricaster & REMI',
+    tricasterSub: 'I set up the Tricaster and ran remote production (REMI) for live state newscasts from Guadalajara: sources, graphics, ad breaks and on-time air.',
+    costaLabel: 'Costa Maya / When the project leaves the studio',
+    costaSub: 'Six weeks of shooting across 11 municipalities of Quintana Roo for TV Azteca (2023). I filmed, edited news and promo pieces and selected about two hours of B-roll, solving in the field what a studio takes for granted.',
     orbitAria: 'Animated bumpers and Tricaster production',
     summary: 'Animated bumpers and transitions. Every piece has to read fast, hold the brand identity and give the edit its rhythm.',
     skills: [
