@@ -70,14 +70,14 @@ export const mlEs: MotionLeadContent = {
     stats: [
       { value: 20, suffix: '+', label: 'Editores capacitados en TV Azteca', tags: ['Capacitación', 'Videotutoriales', 'Control de calidad'] },
       { value: 6, suffix: '', label: 'Noticieros estatales al aire apoyados de producción remota', tags: ['REMI', 'Tricaster', 'Producción de noticieros en vivo'] },
-      { value: 5, suffix: ' años', label: 'En TV Azteca (feb 2021 – ago 2026), de editor a productor de noticias locales', tags: ['Edición', 'Producción de noticias', 'Broadcast'] },
+      { value: 5, suffix: ' años', label: 'En TV Azteca (feb 2021 – ago 2026), de editor a productor de noticieros locales', tags: ['Edición', 'Producción de noticias', 'Broadcast'] },
     ],
     eyebrow: '02 / Coordinación y liderazgo',
     titleA: 'Equipos que entregan',
     titleB: 'a tiempo, todos los días.',
     summary: 'En la televisión en vivo no hay segunda oportunidad. Ahí aprendí a organizar prioridades, revisar calidad bajo presión y formar a otros editores.',
     videoLabel: 'TV Azteca / Producción remota con Tricaster',
-    dates: 'Febrero 2021 – agosto 2026 · Editor → Productor de noticias locales',
+    dates: 'Febrero 2021 – agosto 2026 · Editor → Productor de noticieros locales',
     bullets: [
       <>Formé parte del equipo que operaba desde Guadalajara la producción de forma remota (REMI) de <b>seis noticieros estatales de 30 minutos</b>, con salida al aire de lunes a viernes de 14:30 a 15:00 horas.</>,
       <>Fui capacitado para configurar el Tricaster para REMI y cuidé que cada emisión saliera en orden, a tiempo y con las pautas comerciales correctas.</>,
@@ -197,14 +197,14 @@ export const mlEn: MotionLeadContent = {
     stats: [
       { value: 20, suffix: '+', label: 'Editors trained at TV Azteca', tags: ['Training', 'Video tutorials', 'Quality control'] },
       { value: 6, suffix: '', label: 'State newscasts on air, supported through remote production', tags: ['REMI', 'Tricaster', 'Live newscast production'] },
-      { value: 5, suffix: ' years', label: 'At TV Azteca (Feb 2021 – Aug 2026), from editor to local news producer', tags: ['Editing', 'News production', 'Broadcast'] },
+      { value: 5, suffix: ' years', label: 'At TV Azteca (Feb 2021 – Aug 2026), from editor to local newscast producer', tags: ['Editing', 'News production', 'Broadcast'] },
     ],
     eyebrow: '02 / Coordination & leadership',
     titleA: 'Teams that deliver',
     titleB: 'on time, every day.',
     summary: 'Live television gives you no second take. That is where I learned to set priorities, review quality under pressure and train other editors.',
     videoLabel: 'TV Azteca / Remote production with Tricaster',
-    dates: 'February 2021 – August 2026 · Editor → Local News Producer',
+    dates: 'February 2021 – August 2026 · Editor → Local Newscast Producer',
     bullets: [
       <>Part of the Guadalajara team running remote (REMI) production for <b>six 30-minute state newscasts</b>, on air Monday to Friday from 2:30 to 3:00 p.m.</>,
       <>Trained to configure Tricaster for REMI and made sure every show aired in order, on time and with the correct commercial breaks.</>,
