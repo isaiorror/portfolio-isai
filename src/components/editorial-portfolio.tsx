@@ -111,7 +111,7 @@ export function EditorialPortfolio({ c }: { c: MotionLeadContent }) {
           <dl className="ed-facts">{t.aalatam.facts.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}</dl>
         </article>
       </div>
-      <div className="ed-orbit"><OrbitReel items={[...['/hubwell-01.mp4', '/hubwell-02.mp4', '/hubwell_3.mov'].map((src, i) => ({ src, label: t.hubwell.labels[i] })), { src: '/AALATAM%20V4.mp4', label: t.aalatam.label }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
+      <div className="ed-orbit"><OrbitReel items={[...['/hubwell-01.mp4', '/hubwell-02.mp4', '/hubwell_3.mov'].map((src, i) => ({ src, label: t.hubwell.labels[i] })), { src: '/AALATAM%20V4.mp4', label: t.aalatam.label }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
     </Sheet>
 
     {/* 02 Coordinación */}
