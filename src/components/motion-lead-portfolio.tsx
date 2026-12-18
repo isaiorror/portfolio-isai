@@ -1,10 +1,8 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { Reveal } from '@/components/reveal';
 import { HeroMotion } from '@/components/hero-motion';
 import { HeroYears, LeadStats } from '@/components/lead-stats';
 import { OrbitReel } from '@/components/orbit-reel';
-import { Video } from '@/components/editing-portfolio';
 import type { MotionLeadContent } from '@/lib/motion-lead-content';
 
 // Portafolio principal: /es (español) y /en (inglés). Los textos viven en src/lib/motion-lead-content.tsx.
@@ -47,10 +45,6 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
 
     <section id="ml-field" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.field.eyebrow}</p><h2 className="edit-title"><Lines a={c.field.titleA} b={c.field.titleB}/></h2></Reveal>
-      <article className="edit-background edit-field-assignment">
-        <div className="edit-assignment-media"><Image src="/FOTO%20TLAJ.jpg" alt={t.tlajtoli.photoAlt} width={1000} height={700}/><Video src="/tlajtoali-video.mp4" label="Tlajtoli 2026 / Reel" t={t}/></div>
-        <div><p className="eyebrow">{c.field.tlajtoliEyebrow}</p><h3>{t.tlajtoli.heading}</h3><p>{t.tlajtoli.body}</p></div>
-      </article>
       <h3 className="ml-subtitle">{c.field.shootTitle}</h3>
       <Cards items={c.field.shoot}/>
     </div></section>
@@ -64,7 +58,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
 
     <section id="ml-corporate" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.corporate.eyebrow}</p><h2 className="edit-title"><Lines a={c.corporate.titleA} b={c.corporate.titleB}/></h2><p className="edit-summary">{c.corporate.summary}</p></Reveal>
-      <OrbitReel wide items={c.corporate.items.map((v) => ({ youtube: v.id, label: v.client, sub: `${v.kind} · ${v.role}` }))} aria={c.corporate.orbitAria} labels={c.orbit} />
+      <OrbitReel wide items={[{ src: '/tlajtoali-video.mp4', label: c.field.tlajtoliEyebrow, sub: t.tlajtoli.body }, ...c.corporate.items.map((v) => ({ youtube: v.id, label: v.client, sub: `${v.kind} · ${v.role}` }))]} aria={c.corporate.orbitAria} labels={c.orbit} />
     </div></section>
 
     <section id="ml-tools" className="section"><div className="section-inner">
