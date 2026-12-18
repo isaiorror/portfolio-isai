@@ -1,4 +1,5 @@
 """CV en inglés (una página) para /en: public/isai-rodriguez-cv-en.pdf. Mismo diseño que build_cv_es.py.
+Paleta azul + lila: azul #2F5BD3 en acentos, lila #B8A6F2 sobre el encabezado azul marino #0F1B33.
 
 Uso: python scripts/build_cv_en.py
 Necesita reportlab. Busca Carlito o Calibri/Arial; si no hay ninguna, usa Liberation Sans.
@@ -31,13 +32,14 @@ else:
     raise SystemExit("No se encontró una fuente TTF compatible.")
 
 W, H = A4
-INK = colors.HexColor("#101820")
-TEXT = colors.HexColor("#2A3238")
-MUTED = colors.HexColor("#5E6A72")
-ORANGE = colors.HexColor("#E8551E")
-SIDE_BG = colors.HexColor("#F3F2EF")
+INK = colors.HexColor("#0F1B33")
+TEXT = colors.HexColor("#26304A")
+MUTED = colors.HexColor("#5F6880")
+PURPLE = colors.HexColor("#2F5BD3")  # azul de acento
+AMBER = colors.HexColor("#B8A6F2")  # lila
+SIDE_BG = colors.HexColor("#EEF0FA")
 CHIP = colors.HexColor("#FFFFFF")
-CHIP_LINE = colors.HexColor("#D5D9DC")
+CHIP_LINE = colors.HexColor("#CDD4EC")
 WHITE = colors.white
 
 HEADER_H = 112
@@ -106,13 +108,13 @@ def para(c, text, x, y, width, size=9.1, leading=12.6, color=TEXT, font="Sans"):
 def bullet(c, parts, y, x=MAIN_X, right=MAIN_R, size=9):
     if isinstance(parts, str):
         parts = [(parts, False)]
-    c.setFillColor(ORANGE)
+    c.setFillColor(PURPLE)
     c.circle(x + 4, y + 2.6, 1.5, stroke=0, fill=1)
     return draw_rich(c, parts, x + 11, y, right - x - 11, size=size, leading=12.2) - 2.5
 
 
 def section(c, title, x, y):
-    c.setFillColor(ORANGE)
+    c.setFillColor(PURPLE)
     c.rect(x, y - 1, 9, 6, stroke=0, fill=1)
     c.setFillColor(INK)
     c.setFont("Sans-Bold", 9)
@@ -160,12 +162,12 @@ c.rect(0, H - HEADER_H, W, HEADER_H, stroke=0, fill=1)
 c.setFillColor(WHITE)
 c.setFont("Sans-Bold", 25)
 c.drawString(MAIN_X, H - 44, "ISAÍ RODRÍGUEZ ORTEGA")
-c.setFillColor(ORANGE)
+c.setFillColor(AMBER)
 c.setFont("Sans-Bold", 10)
 c.drawString(MAIN_X, H - 62, "  ".join("AUDIOVISUAL PRODUCER & DIRECTOR"))
-c.setFillColor(colors.HexColor("#C4CDD2"))
+c.setFillColor(colors.HexColor("#C9D2EA"))
 c.setFont("Sans", 8.6)
-c.drawString(MAIN_X, H - 79, "Filming  ·  Editing & color  ·  Motion graphics  ·  Team coordination")
+c.drawString(MAIN_X, H - 79, "Filming  ·  Editing & color  ·  Motion graphics  ·  AI video  ·  Team leadership")
 
 c.setFont("Sans", 8.2)
 contact = ["Guadalajara, Mexico  ·  +52 771 189 1450", "orror.isai@outlook.com", "linkedin.com/in/iro/",
@@ -176,17 +178,16 @@ for row in contact:
     cy -= 11.5
 c.setFillColor(WHITE)
 c.setFont("Sans-Bold", 8.2)
-avail = "Available immediately · On-site or hybrid in Guadalajara"
+avail = "Available immediately · Remote, hybrid or on-site in GDL"
 c.drawRightString(SIDE_R, cy, avail)
-c.setFillColor(ORANGE)
+c.setFillColor(AMBER)
 c.circle(SIDE_R - pdfmetrics.stringWidth(avail, "Sans-Bold", 8.2) - 7, cy + 2.8, 2.6, stroke=0, fill=1)
 
-# Barra de acento
-c.setFillColor(ORANGE)
+# Barra de acento: azul + lila
+c.setFillColor(PURPLE)
 c.rect(MAIN_X, H - HEADER_H - 7, 170, 3, stroke=0, fill=1)
-c.setFillColor(colors.HexColor("#2A3238"))
-for i in range(4):
-    c.rect(MAIN_X + 176 + i * 42, H - HEADER_H - 7, 38, 3, stroke=0, fill=1)
+c.setFillColor(AMBER)
+c.rect(MAIN_X + 176, H - HEADER_H - 7, 38, 3, stroke=0, fill=1)
 
 # Columna lateral
 c.setFillColor(SIDE_BG)
@@ -196,32 +197,36 @@ c.rect(SIDE_X - 10, 0, W - SIDE_X + 10, H - HEADER_H, stroke=0, fill=1)
 y = H - HEADER_H - 26
 y = section(c, "Profile", MAIN_X, y)
 y = para(c,
-    "Audiovisual producer and director with 15+ years in television, advertising and digital content. "
-    "I handle projects end to end: scripting and shoot planning, camera, basic lighting and location sound, "
-    "and post-production with editing, basic color correction, audio mixing and motion graphics in After Effects. "
-    "At TV Azteca I was part of the remote production team for six state newscasts, reviewed the quality of "
-    "20+ stories per shift and trained 20+ editors.",
+    "Audiovisual producer and director with 15+ years in production: 5 at TV Azteca and the last year creating "
+    "campaigns and reels for brands. I joined as an editor and two months later I was producing local newscasts. "
+    "With six live newscasts every day there is no room for error, and that is where I learned to stay calm under "
+    "pressure, set priorities, lead the team and delegate operations. I take a project from idea to published piece: "
+    "budget, script, props and planning, filming, lighting and location sound, editing, color in Lumetri, mixing and "
+    "motion graphics in After Effects, and I bring in generative AI (Higgsfield, Google Flow) to deliver faster.",
     MAIN_X, y, MAIN_R - MAIN_X) - 8
 
 y = section(c, "Relevant experience", MAIN_X, y)
-y = job(c, "Local News Producer / Video Editor", "TV Azteca – CNP Jalisco  |  Feb 2021 – Aug 2026", y)
+y = job(c, "Local Newscast Producer / Video Editor", "TV Azteca – CNP Jalisco  |  Feb 2021 – Aug 2026", y)
 for parts in [
-    [("Promoted from video editor to local news producer within two months, during the rollout of the third National Production Center.", False)],
-    [("Part of the Guadalajara team coordinating remote (REMI) production of ", False),
-     ("six 30-minute state newscasts", True), (" airing Monday to Friday.", False)],
-    [("Configured Tricaster for REMI, edited stories and full newscasts, and made sure every show aired in order and on time.", False)],
-    [("Reviewed the visual and technical quality of 20+ stories per shift; contributed to an approximate ", False),
-     ("70% reduction in editing errors.", True)],
+    [("Promoted to producer during the launch of the third National Production Center.", False)],
+    [("Part of the Guadalajara team running remote (REMI) production of ", False),
+     ("six 30-minute state newscasts", True), (" on air Monday to Friday, including review of in-show sponsorships and the commercial breaks between blocks.", False)],
+    [("Configured Tricaster for REMI and edited stories and full newscasts.", False)],
+    [("Reviewed the visual and technical quality of 20+ stories per shift; helped cut editing errors by about ", False),
+     ("70%.", True)],
     [("Trained ", False), ("20+ editors", True), (" with operating documentation, visual references and video tutorials.", False)],
     [("Editor and director on a 45-day special assignment along the Costa Maya of Quintana Roo: filmed, edited and selected B-roll.", False)],
 ]:
     y = bullet(c, parts, y)
 y -= 4
 
-y = job(c, "Freelance Video Editor & Audiovisual Producer", "Independent projects  |  Sep 2026 – present", y)
+y = job(c, "Producer, Editor & AI Video Creator (freelance)", "Brands and agencies  |  Sep 2026 – present", y)
 for parts in [
-    [("HUBWELL Logistics: ", True), ("I produce on location and edit 60–90 s 9:16 Reels in CapCut Pro, with animated text, overlays, AI effects and the brand identity.", False)],
-    [("Tlajtoli 2026", True), (" (CEDSPI, Hidalgo State Government): directed a 90-minute two-camera broadcast, plus an institutional capsule and a reel.", False)],
+    [("HUBWELL Logistics: ", True), ("producer and editor of 9:16 Reels for Instagram and Facebook in CapCut Pro; an account of 15–20 videos a month shared by two editors.", False)],
+    [("AALATAM", True), (" (ad agency): pre-production with script and planning, and a version of the spot ", False), ("made 100% with AI", True), (" for the client.", False)],
+    [("AI video: ", True), ("9:16 action sequence with Higgsfield and a seasonal reel for ", False), ("La Festa", True), (" in CapCut Pro.", False)],
+    [("Reels and videos for independent artists: ", True), ("shot on a Sony FX30; editing and post in Premiere and After Effects.", False)],
+    [("Tlajtoli 2026", True), (" (CEDSPI, Hidalgo State Government): directed a 90-min two-camera broadcast, plus an institutional capsule and a reel.", False)],
 ]:
     y = bullet(c, parts, y)
 y -= 6
@@ -229,11 +234,11 @@ y -= 6
 y = section(c, "Earlier experience", MAIN_X, y)
 y = job(c, "Freelance Audiovisual Producer & Editor", "Independent projects  |  2012 – 2021", y)
 y = bullet(c, "Scripted, filmed and edited corporate and commercial videos for IDIM Olben, Pro Mujer Hidalgo and Ciudad 88. Investigative camera operator for Igualdad Animal.", y) - 3
-y = job(c, "Sports News Producer & Editor", "Teleportal (formerly Laya Comunica)  |  2006 – 2008", y)
+y = job(c, "Sports Newscast Producer & Editor", "Teleportal (formerly Laya Comunica)  |  2006 – 2008", y)
 y = bullet(c, "Produced a sports newscast and edited general programming. Freelance editor and commercial producer for TV Azteca Hidalgo.", y) - 3
-y = job(c, "Materials & Demand Planning", "Bombardier Transportation  |  2009 – 2010", y)
-y = bullet(c, "Main role: materials and demand planning, working in English with teams in Canada.", y)
-y = bullet(c, "Side project outside working hours: produced corporate video and photography for internal communications.", y)
+y = job(c, "Demand Planning & Materials Expediting", "Bombardier Transportation  |  2009 – 2010", y)
+y = bullet(c, [("Using SAP, kept materials on schedule for a ", False), ("locomotive project,", True), ("working in English with ", False), ("EMD Diesel in Canada.", True)], y)
+y = bullet(c, "On my own initiative, after hours: corporate video and photography of the locomotives.", y)
 
 c.setFillColor(MUTED)
 c.setFont("Sans", 7)
@@ -244,10 +249,11 @@ sw = SIDE_R - SIDE_X
 y = H - HEADER_H - 26
 y = section(c, "Production", SIDE_X, y)
 for title, body in [
-    ("Pre-production", "Scripting and shoot planning: crew, schedule and technical needs."),
-    ("Filming", "Camera (Sony FX30, DJI Osmo), basic lighting and location sound with DJI wireless mics."),
-    ("Post-production", "Narrative editing, basic color correction in Lumetri (white balance and exposure), audio mixing and exports per platform, 16:9 and 9:16."),
+    ("Pre-production", "Budget, script, props and shoot planning: crew, schedule and technical needs."),
+    ("Filming", "Sony FX30 (S-Log3) and DJI Osmo cameras, lighting and location sound with DJI wireless mics."),
+    ("Post-production", "Narrative editing, color in Lumetri (white balance, exposure and S-Log3 LUTs), audio mixing and exports per platform, 16:9 and 9:16."),
     ("Motion graphics", "Animated text, lower thirds, overlays, keyframes, masks and tracking in After Effects."),
+    ("AI video", "Generative image and video with Higgsfield and Google Flow, built into the final edit."),
     ("Coordination", "Priorities and deadlines, quality review and training."),
 ]:
     c.setFillColor(INK)
@@ -258,10 +264,10 @@ y -= 3
 
 y = section(c, "Tools", SIDE_X, y)
 for title, items in [
-    ("Adobe", ["Premiere Pro", "After Effects", "Photoshop", "Illustrator", "Audition"]),
+    ("Adobe", ["Premiere Pro", "After Effects", "Photoshop", "Illustrator", "Audition", "Media Encoder"]),
     ("Editing", ["CapCut Pro", "Final Cut Pro"]),
-    ("Production", ["Sony FX30", "DJI Osmo", "DJI wireless mics", "Tricaster (REMI)", "OBS"]),
-    ("Artificial intelligence", ["ChatGPT", "Claude", "Google Flow", "Higgsfield"]),
+    ("Gear", ["Sony FX30", "DJI Osmo", "DJI wireless mics", "Tricaster (REMI)", "NDI", "OBS"]),
+    ("Artificial intelligence", ["Higgsfield", "Google Flow", "ChatGPT", "Claude"]),
 ]:
     c.setFillColor(INK)
     c.setFont("Sans-Bold", 8.6)
