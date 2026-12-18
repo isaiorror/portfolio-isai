@@ -201,15 +201,14 @@ y = para(c,
     "campañas y reels para marcas. Entré como editor y a los dos meses ya era productor de noticieros locales. "
     "Con seis noticieros en vivo cada día no hay margen de error, y ahí aprendí a mantener la cabeza fría bajo "
     "presión para definir prioridades, dirigir al equipo y delegar la operación. Llevo un proyecto de la idea a la "
-    "pieza publicada: guion, rodaje con cámara, iluminación y audio directo, edición, color en Lumetri, mezcla y "
-    "motion graphics en After Effects, e integro IA generativa (Higgsfield, Google Flow) para entregar más rápido "
-    "sin bajar la calidad.",
+    "pieza publicada: presupuesto, guion, props y planeación, rodaje, iluminación y audio directo, edición, color en Lumetri, mezcla y "
+    "motion graphics en After Effects, e integro IA generativa (Higgsfield, Google Flow) para entregar más rápido.",
     MAIN_X, y, MAIN_R - MAIN_X) - 8
 
 y = section(c, "Experiencia relevante", MAIN_X, y)
 y = job(c, "Productor de noticieros locales / Editor de video", "TV Azteca – CNP Jalisco  |  feb 2021 – ago 2026", y)
 for parts in [
-    [("Ascendí de editor de video a productor de noticieros locales a los dos meses, durante la implementación del tercer Centro Nacional de Producción.", False)],
+    [("Ascendí a productor en el arranque del tercer Centro Nacional de Producción.", False)],
     [("Formé parte del equipo que coordinaba desde Guadalajara la producción remota (REMI) de ", False),
      ("seis noticieros estatales de 30 minutos", True), (" al aire de lunes a viernes, incluida la revisión de la comercialización dentro de los programas y de las pautas comerciales entre bloques.", False)],
     [("Configuré el Tricaster para REMI y edité notas y noticieros completos.", False)],
@@ -237,8 +236,9 @@ y = job(c, "Productor audiovisual y editor independiente", "Proyectos independie
 y = bullet(c, "Guion, grabación y edición de videos corporativos y comerciales para IDIM Olben, Pro Mujer Hidalgo y Ciudad 88. Camarógrafo de investigación para Igualdad Animal.", y) - 3
 y = job(c, "Productor de noticiero deportivo y editor", "Teleportal (antes Laya Comunica)  |  2006 – 2008", y)
 y = bullet(c, "Produje un noticiero deportivo y edité programación general. Editor externo y productor comercial para TV Azteca Hidalgo.", y) - 3
-y = job(c, "Planeación de materiales y demanda", "Bombardier Transportation  |  2009 – 2010", y)
-y = bullet(c, "Planeación en inglés con equipos en Canadá; fuera del horario laboral, video corporativo y fotografía para comunicación interna.", y)
+y = job(c, "Planeación de la demanda y expeditación de materiales", "Bombardier Transportation  |  2009 – 2010", y)
+y = bullet(c, [("Con SAP, aseguré a tiempo los materiales de un ", False), ("proyecto de locomotoras,", True), ("coordinando en inglés con ", False), ("EMD Diesel en Canadá.", True)], y)
+y = bullet(c, "Por iniciativa propia, fuera de horario: video corporativo y fotos de las locomotoras.", y)
 
 c.setFillColor(MUTED)
 c.setFont("Sans", 7)
@@ -249,7 +249,7 @@ sw = SIDE_R - SIDE_X
 y = H - HEADER_H - 26
 y = section(c, "Realización", SIDE_X, y)
 for title, body in [
-    ("Preproducción", "Guion y planeación del rodaje: equipo, tiempos y necesidades técnicas."),
+    ("Preproducción", "Presupuesto, guion, props y planeación del rodaje: equipo, tiempos y necesidades técnicas."),
     ("Rodaje", "Cámara Sony FX30 (S-Log3) y DJI Osmo, iluminación y audio directo con micrófonos inalámbricos DJI."),
     ("Postproducción", "Edición y montaje narrativo, color en Lumetri (balance, exposición y LUT para S-Log3), mezcla de audio y exportación por plataforma, 16:9 y 9:16."),
     ("Motion graphics", "Texto animado, plecas, overlays, keyframes, máscaras y tracking en After Effects."),
