@@ -54,9 +54,6 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
 
     <section id="ml-tools" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.tools.eyebrow}</p><h2 className="edit-title"><Lines a={c.tools.titleA} b={c.tools.titleB}/></h2></Reveal>
-      <Cards items={c.tools.skills}/>
-      <h3 className="ml-subtitle">Motion graphics</h3>
-      <Cards items={c.motion.skills}/>
       <ToolChips items={c.tools.chips} aria={c.tools.chipsAria} hint={c.tools.chipsHint} />
     </div></section>
 
