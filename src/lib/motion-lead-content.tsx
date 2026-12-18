@@ -124,7 +124,7 @@ export const mlEs: MotionLeadContent = {
     ],
   },
   corporate: {
-    eyebrow: '04 / Video corporativo, eventos y rodaje',
+    eyebrow: '03 / Video corporativo, eventos y rodaje',
     titleA: 'Del guion',
     titleB: 'a la pantalla.',
     summary: 'Proyectos para marcas e instituciones, de la idea a la entrega final.',
@@ -137,7 +137,7 @@ export const mlEs: MotionLeadContent = {
     ].map(([kind, role], i) => ({ id: corporateIds[i], client: clients[i], kind, role })),
   },
   tools: {
-    eyebrow: '05 / Herramientas e IA',
+    eyebrow: '04 / Herramientas e IA',
     titleA: 'Las herramientas',
     titleB: 'correctas para cada pieza.',
     skills: [
@@ -257,7 +257,7 @@ export const mlEn: MotionLeadContent = {
     ],
   },
   corporate: {
-    eyebrow: '04 / Corporate video, events & shoots',
+    eyebrow: '03 / Corporate video, events & shoots',
     titleA: 'From script',
     titleB: 'to screen.',
     summary: 'Projects for brands and institutions, from the first idea to final delivery.',
@@ -270,7 +270,7 @@ export const mlEn: MotionLeadContent = {
     ].map(([kind, role], i) => ({ id: corporateIds[i], client: clients[i], kind, role })),
   },
   tools: {
-    eyebrow: '05 / Tools & AI',
+    eyebrow: '04 / Tools & AI',
     titleA: 'The right tools',
     titleB: 'for every piece.',
     skills: [
