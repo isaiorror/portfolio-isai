@@ -21,7 +21,7 @@ export type MotionLeadContent = {
   orbit: { open: string; youtube: string; soundOn: string; soundOff: string; prev: string; next: string; play: string };
   hero: { srTitle: string; intro: string; tools: string[]; toolsAria: string; availability: string };
   proof: Pair[];
-  campaigns: { eyebrow: string; titleA: string; titleB: string; orbitAria: string; aroLabel: string };
+  campaigns: { eyebrow: string; titleA: string; titleB: string; orbitAria: string; aroLabel: string; aroSub: string };
   lead: {
     eyebrow: string; titleA: string; titleB: string; summary: string; videoLabel: string; dates: string;
     bullets: ReactNode[]; workflowTitle: string; workflow: Pair[];
@@ -62,7 +62,7 @@ export const mlEs: MotionLeadContent = {
     availability: capcutEs.hero.availability,
   },
   proof: capcutEs.proof,
-  campaigns: { eyebrow: '01 / Campañas y redes', titleA: 'Marcas en formato', titleB: 'vertical.', orbitAria: 'Videos verticales para campañas y redes', aroLabel: 'Aro aéreo / Reel de espectáculo' },
+  campaigns: { eyebrow: '01 / Campañas y redes', titleA: 'Marcas en formato', titleB: 'vertical.', orbitAria: 'Videos verticales para campañas y redes', aroLabel: 'Aro aéreo / Reel de espectáculo', aroSub: 'Grabación, edición y postproducción' },
   lead: {
     eyebrow: '02 / Coordinación y liderazgo',
     titleA: 'Equipos que entregan',
@@ -176,7 +176,7 @@ export const mlEn: MotionLeadContent = {
     ['6', 'State newscasts on air, supported through remote production'],
     ['15+ years', 'In audiovisual production, editing and motion graphics'],
   ],
-  campaigns: { eyebrow: '01 / Campaigns & social', titleA: 'Brands in', titleB: 'vertical format.', orbitAria: 'Vertical videos for campaigns and social media', aroLabel: 'Aerial hoop / Show reel' },
+  campaigns: { eyebrow: '01 / Campaigns & social', titleA: 'Brands in', titleB: 'vertical format.', orbitAria: 'Vertical videos for campaigns and social media', aroLabel: 'Aerial hoop / Show reel', aroSub: 'Filming, editing & post-production' },
   lead: {
     eyebrow: '02 / Coordination & leadership',
     titleA: 'Teams that deliver',
