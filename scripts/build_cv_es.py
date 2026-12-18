@@ -1,5 +1,5 @@
 """CV en español (una página) para /es: public/isai-rodriguez-cv-es.pdf.
-Marca Jacaranda: morado #6B3FB8 sólido + ámbar #FFB627; el morado nunca va como texto sobre fondo oscuro.
+Paleta azul + lila: azul #2F5BD3 en acentos, lila #B8A6F2 sobre el encabezado azul marino #0F1B33.
 
 Uso: python scripts/build_cv_es.py
 Necesita reportlab. Busca Carlito o Calibri/Arial; si no hay ninguna, usa Liberation Sans.
@@ -32,14 +32,14 @@ else:
     raise SystemExit("No se encontró una fuente TTF compatible.")
 
 W, H = A4
-INK = colors.HexColor("#1C1326")
-TEXT = colors.HexColor("#2E2638")
-MUTED = colors.HexColor("#6A6175")
-PURPLE = colors.HexColor("#6B3FB8")
-AMBER = colors.HexColor("#FFB627")
-SIDE_BG = colors.HexColor("#F3EFF7")
+INK = colors.HexColor("#0F1B33")
+TEXT = colors.HexColor("#26304A")
+MUTED = colors.HexColor("#5F6880")
+PURPLE = colors.HexColor("#2F5BD3")  # azul de acento
+AMBER = colors.HexColor("#B8A6F2")  # lila
+SIDE_BG = colors.HexColor("#EEF0FA")
 CHIP = colors.HexColor("#FFFFFF")
-CHIP_LINE = colors.HexColor("#D9D0E6")
+CHIP_LINE = colors.HexColor("#CDD4EC")
 WHITE = colors.white
 
 HEADER_H = 112
@@ -165,7 +165,7 @@ c.drawString(MAIN_X, H - 44, "ISAÍ RODRÍGUEZ ORTEGA")
 c.setFillColor(AMBER)
 c.setFont("Sans-Bold", 10)
 c.drawString(MAIN_X, H - 62, "  ".join("PRODUCTOR Y REALIZADOR AUDIOVISUAL"))
-c.setFillColor(colors.HexColor("#CFC6DB"))
+c.setFillColor(colors.HexColor("#C9D2EA"))
 c.setFont("Sans", 8.6)
 c.drawString(MAIN_X, H - 79, "Rodaje  ·  Edición y color  ·  Motion graphics  ·  Video con IA  ·  Coordinación")
 
@@ -183,7 +183,7 @@ c.drawRightString(SIDE_R, cy, avail)
 c.setFillColor(AMBER)
 c.circle(SIDE_R - pdfmetrics.stringWidth(avail, "Sans-Bold", 8.2) - 7, cy + 2.8, 2.6, stroke=0, fill=1)
 
-# Barra de acento: morado sólido + ámbar
+# Barra de acento: azul + lila
 c.setFillColor(PURPLE)
 c.rect(MAIN_X, H - HEADER_H - 7, 170, 3, stroke=0, fill=1)
 c.setFillColor(AMBER)
