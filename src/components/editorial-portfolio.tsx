@@ -111,7 +111,7 @@ export function EditorialPortfolio({ c }: { c: MotionLeadContent }) {
           <dl className="ed-facts">{t.aalatam.facts.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}</dl>
         </article>
       </div>
-      <div className="ed-orbit"><OrbitReel items={[{ src: '/ia-accion.mp4', label: c.tools.ai.label, sub: c.tools.ai.title }, { src: '/hubwell_3.mov', label: t.hubwell.labels[2] }, { src: '/AALATAM%20V4.mp4', label: t.aalatam.label }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel, sub: c.campaigns.aroSub }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
+      <div className="ed-orbit"><OrbitReel items={[{ src: '/ia-accion.mp4', label: c.tools.ai.label, sub: c.tools.ai.title }, { src: '/lafesta-posada.mp4', label: c.campaigns.festaLabel, sub: c.campaigns.festaSub }, { src: '/hubwell_3.mov', label: t.hubwell.labels[2] }, { src: '/AALATAM%20V4.mp4', label: t.aalatam.label }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel, sub: c.campaigns.aroSub }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
     </Sheet>
 
     {/* 02 Coordinación */}
