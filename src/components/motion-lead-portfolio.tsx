@@ -77,6 +77,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
     <section id="ml-tools" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.tools.eyebrow}</p><h2 className="edit-title"><Lines a={c.tools.titleA} b={c.tools.titleB}/></h2></Reveal>
       <Cards items={c.tools.skills}/>
+      <article className="ml-ai"><Video src="/ia-accion.mp4" label={c.tools.ai.label} t={t} vertical/><div><p className="eyebrow">{c.tools.ai.eyebrow}</p><h3>{c.tools.ai.title}</h3><p>{c.tools.ai.body}</p></div></article>
     </div></section>
 
     <footer id="ml-contact" className="contact-section"><div className="section-inner contact-layout"><div><h2><Lines a={c.contact.titleA} b={c.contact.titleB}/></h2></div><div className="contact-details"><h3>Isaí Rodríguez Ortega</h3><p>{c.contact.location}<br/>{c.contact.availability}</p><a href="mailto:orror.isai@outlook.com">orror.isai@outlook.com</a><a href="https://www.linkedin.com/in/iro/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a className="button primary" href={c.cv} download>{c.downloadCv}</a></div></div><div className="footer-line"><span>© {new Date().getFullYear()}</span><Link href={c.alt.href} hrefLang={c.lang === 'es' ? 'en' : 'es'}>{c.alt.footer}</Link></div></footer>

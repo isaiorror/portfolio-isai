@@ -161,6 +161,7 @@ export function EditorialPortfolio({ c }: { c: MotionLeadContent }) {
     <Sheet id="ml-tools" tone="paper" code="6.0" label={split(c.tools.eyebrow)[1]} c={c}>
       <Head eyebrow={c.tools.eyebrow} a={c.tools.titleA} b={c.tools.titleB} />
       <Table items={c.tools.skills} />
+      <article className="ed-split ed-field ed-ai"><Video src="/ia-accion.mp4" label={c.tools.ai.label} t={t} vertical /><div><p className="ed-kicker">{c.tools.ai.eyebrow}</p><h3 className="ed-h3">{c.tools.ai.title}</h3><p>{c.tools.ai.body}</p></div></article>
     </Sheet>
 
     {/* Contacto */}

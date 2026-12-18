@@ -32,7 +32,7 @@ export type MotionLeadContent = {
     eyebrow: string; titleA: string; titleB: string; summary: string; orbitAria: string;
     items: { id: string; client: string; kind: string; role: string }[];
   };
-  tools: { eyebrow: string; titleA: string; titleB: string; skills: Pair[] };
+  tools: { eyebrow: string; titleA: string; titleB: string; skills: Pair[]; ai: { eyebrow: string; title: string; body: string; label: string } };
   contact: { titleA: string; titleB: string; location: string; availability: string };
   // Diseño editorial (láminas): textos cortos de la portada, métricas y encabezados
   ed: { folio: string; role: string; yearsLabel: string; reel: string; metricsTitle: string; metrics: Pair[]; processTitle: string; contactKicker: string };
@@ -131,6 +131,12 @@ export const mlEs: MotionLeadContent = {
       ['Edición y producción', 'CapCut Pro, Final Cut Pro, Tricaster (REMI), OBS y NDI. Equipo propio: cámara Sony FX30, DJI Osmo y micrófonos inalámbricos DJI.'],
       ['Inteligencia artificial', 'ChatGPT, Claude, Google Flow y Higgsfield para ideación, guiones, organización y producción de contenidos.'],
     ],
+    ai: {
+      eyebrow: 'Video con IA / 2026',
+      title: 'Acción de videojuego, generada con IA.',
+      body: 'Pieza vertical 9:16 creada con herramientas de IA generativa: persecución, helicóptero y salto en paracaídas con interfaz de videojuego, armada y editada como una sola secuencia.',
+      label: 'IA / Secuencia de acción 9:16',
+    },
   },
   ed: {
     folio: 'Portafolio 2026',
@@ -245,6 +251,12 @@ export const mlEn: MotionLeadContent = {
       ['Editing & production', 'CapCut Pro, Final Cut Pro, Tricaster (REMI), OBS and NDI. My own kit: Sony FX30 camera, DJI Osmo and DJI wireless mics.'],
       ['Artificial intelligence', 'ChatGPT, Claude, Google Flow and Higgsfield for ideation, scripting, organization and content production.'],
     ],
+    ai: {
+      eyebrow: 'AI video / 2026',
+      title: 'Video game action, made with AI.',
+      body: 'A vertical 9:16 piece created with generative AI tools: a chase, a helicopter and a parachute jump with a video game HUD, assembled and edited as a single sequence.',
+      label: 'AI / 9:16 action sequence',
+    },
   },
   ed: {
     folio: 'Portfolio 2026',
