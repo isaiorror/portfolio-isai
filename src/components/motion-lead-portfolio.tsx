@@ -30,7 +30,7 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
 
     <section id="ml-campaigns" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.campaigns.eyebrow}</p><h2 className="edit-title"><Lines a={c.campaigns.titleA} b={c.campaigns.titleB}/></h2><p className="edit-summary">{c.campaigns.summary}</p></Reveal>
-      <div className="ml-orbit-wrap"><OrbitReel items={[{ src: '/ia-accion.mp4', label: c.tools.ai.label, sub: c.tools.ai.title }, { src: '/lafesta-posada.mp4', label: c.campaigns.festaLabel, sub: c.campaigns.festaSub }, { src: '/hubwell_3.mov', label: c.campaigns.hubwellLabel, sub: c.campaigns.hubwellSub }, { src: '/AALATAM%20V4.mp4', label: t.aalatam.eyebrow, sub: c.campaigns.aalatamSub }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel, sub: c.campaigns.aroSub }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
+      <div className="ml-orbit-wrap"><OrbitReel items={[{ src: '/ia-accion.mp4', label: c.tools.ai.label, sub: c.tools.ai.title }, { src: '/lafesta-posada.mp4', label: c.campaigns.festaLabel, sub: c.campaigns.festaSub }, { src: '/hubwell_3.mov', label: c.campaigns.hubwellLabel, sub: c.campaigns.hubwellSub }, { src: '/aalatam-ia.mp4', label: t.aalatam.eyebrow, sub: c.campaigns.aalatamSub }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel, sub: c.campaigns.aroSub }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
     </div></section>
 
     <section id="ml-lead" className="section ml-lead"><div className="section-inner">
