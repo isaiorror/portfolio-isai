@@ -35,9 +35,9 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
 
     <section id="ml-campaigns" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.campaigns.eyebrow}</p><h2 className="edit-title"><Lines a={c.campaigns.titleA} b={c.campaigns.titleB}/></h2></Reveal>
-      <article id="hubwell" className="edit-case edit-case-hubwell"><div><p className="eyebrow">{t.hubwell.eyebrow}</p><h3>{t.hubwell.titleA}<br/>{t.hubwell.titleB}</h3><p>{t.hubwell.body} <a className="edit-inline-link" href="https://www.instagram.com/hubwell.mx/reels/" target="_blank" rel="noreferrer">{t.hubwell.instagram}</a></p><dl className="edit-facts">{t.hubwell.facts.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}</dl><ul>{t.hubwell.bullets.map((b) => <li key={b}>{b}</li>)}</ul></div></article>
+      <article id="hubwell" className="edit-case edit-case-hubwell"><div><p className="eyebrow">{t.hubwell.eyebrow}</p><h3>{t.hubwell.titleA}<br/>{t.hubwell.titleB}</h3><p>{c.campaigns.hubwellBody} <a className="edit-inline-link" href="https://www.instagram.com/hubwell.mx/reels/" target="_blank" rel="noreferrer">{t.hubwell.instagram}</a></p><dl className="edit-facts">{t.hubwell.facts.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}</dl><ul>{t.hubwell.bullets.map((b) => <li key={b}>{b}</li>)}</ul></div></article>
       <article className="edit-case edit-case-ad ml-case-text"><div><p className="eyebrow">{t.aalatam.eyebrow}</p><h3>{t.aalatam.titleA}<br/>{t.aalatam.titleB}</h3><p>{t.aalatam.body}</p><dl className="edit-facts">{t.aalatam.facts.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}</dl></div></article>
-      <div className="ml-orbit-wrap"><OrbitReel items={[...['/hubwell-01.mp4', '/hubwell-02.mp4', '/hubwell_3.mov'].map((src, i) => ({ src, label: t.hubwell.labels[i] })), { src: '/AALATAM%20V4.mp4', label: t.aalatam.label }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel, sub: c.campaigns.aroSub }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
+      <div className="ml-orbit-wrap"><OrbitReel items={[{ src: '/ia-accion.mp4', label: c.tools.ai.label, sub: c.tools.ai.title }, { src: '/hubwell_3.mov', label: t.hubwell.labels[2] }, { src: '/AALATAM%20V4.mp4', label: t.aalatam.label }, { src: '/aro-aereo.mp4', label: c.campaigns.aroLabel, sub: c.campaigns.aroSub }]} aria={c.campaigns.orbitAria} labels={c.orbit} /></div>
     </div></section>
 
     <section id="ml-lead" className="section ml-lead"><div className="section-inner">
@@ -77,7 +77,6 @@ export function MotionLeadPortfolio({ c }: { c: MotionLeadContent }) {
     <section id="ml-tools" className="section"><div className="section-inner">
       <Reveal><p className="eyebrow">{c.tools.eyebrow}</p><h2 className="edit-title"><Lines a={c.tools.titleA} b={c.tools.titleB}/></h2></Reveal>
       <Cards items={c.tools.skills}/>
-      <article className="ml-ai"><Video src="/ia-accion.mp4" label={c.tools.ai.label} t={t} vertical/><div><p className="eyebrow">{c.tools.ai.eyebrow}</p><h3>{c.tools.ai.title}</h3><p>{c.tools.ai.body}</p></div></article>
     </div></section>
 
     <footer id="ml-contact" className="contact-section"><div className="section-inner contact-layout"><div><h2><Lines a={c.contact.titleA} b={c.contact.titleB}/></h2></div><div className="contact-details"><h3>Isaí Rodríguez Ortega</h3><p>{c.contact.location}<br/>{c.contact.availability}</p><a href="mailto:orror.isai@outlook.com">orror.isai@outlook.com</a><a href="https://www.linkedin.com/in/iro/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a className="button primary" href={c.cv} download>{c.downloadCv}</a></div></div><div className="footer-line"><span>© {new Date().getFullYear()}</span><Link href={c.alt.href} hrefLang={c.lang === 'es' ? 'en' : 'es'}>{c.alt.footer}</Link></div></footer>

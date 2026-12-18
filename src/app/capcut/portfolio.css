@@ -77,5 +77,3 @@
 .orbit--wide .orbit-ring{top:80%;height:110px}
 #ml-corporate .orbit{margin-top:40px}
 @media(max-width:700px){.orbit--wide .orbit-stage{height:min(360px,75vw)}.orbit--wide .orbit-card{width:78vw}.orbit--wide .orbit-ring{top:82%;height:60px}}
-.ml-ai{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:50px;align-items:center;border-top:1px solid var(--line);padding-top:40px}.ml-ai .edit-video.vertical video{max-height:600px}.ml-ai h3{font-size:clamp(1.8rem,3vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:10px 0 20px}.ml-ai p:not(.eyebrow){color:var(--muted);max-width:520px}
-@media(max-width:700px){.ml-ai{grid-template-columns:1fr;gap:24px}.ml-ai .edit-video{max-width:340px}}

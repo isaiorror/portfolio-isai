@@ -160,4 +160,3 @@
   .ed-giant{white-space:normal;font-size:clamp(3rem,15.5vw,9rem)}
   .ed-header{gap:10px}.ed-header .ed-btn{padding:0 12px}
 }
-.ed-ai{grid-template-columns:minmax(220px,340px) 1fr;align-items:center;margin-top:40px}.ed .edit-video.vertical video{aspect-ratio:9/16}
