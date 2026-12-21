@@ -202,7 +202,7 @@ y = para(c,
     "With six live newscasts every day there is no room for error, and that is where I learned to stay calm under "
     "pressure, set priorities, lead the team and delegate operations. I take a project from idea to published piece: "
     "budget, script, props and planning, filming, lighting and location sound, editing, color in Lumetri, mixing and "
-    "motion graphics in After Effects, and I bring in generative AI (Higgsfield, Google Flow) to deliver faster.",
+    "motion graphics in After Effects, and I bring in generative AI (Higgsfield, Google Flow) and AI agents connected to Blender to deliver faster.",
     MAIN_X, y, MAIN_R - MAIN_X) - 8
 
 y = section(c, "Relevant experience", MAIN_X, y)
@@ -223,7 +223,7 @@ y -= 4
 y = job(c, "Producer, Editor & AI Video Creator (freelance)", "Brands and agencies  |  Sep 2026 – present", y)
 for parts in [
     [("HUBWELL Logistics: ", True), ("producer and editor of 9:16 Reels for Instagram and Facebook in CapCut Pro; an account of 15–20 videos a month shared by two editors.", False)],
-    [("AALATAM", True), (" (ad agency): pre-production with script and planning, and a version of the spot ", False), ("made 100% with AI", True), (" for the client.", False)],
+    [("AALATAM", True), (" (ad agency): pre-production with script and planning, a version of the spot ", False), ("made 100% with AI,", True), ("plus a 3D previz and logo animation in ", False), ("Blender with AI.", True)],
     [("AI video: ", True), ("9:16 action sequence with Higgsfield and a seasonal reel for ", False), ("La Festa", True), (" in CapCut Pro.", False)],
     [("Reels and videos for independent artists: ", True), ("shot on a Sony FX30; editing and post in Premiere and After Effects.", False)],
     [("Tlajtoli 2026", True), (" (CEDSPI, Hidalgo State Government): directed a 90-min two-camera broadcast, plus an institutional capsule and a reel.", False)],
@@ -253,7 +253,7 @@ for title, body in [
     ("Filming", "Sony FX30 (S-Log3) and DJI Osmo cameras, lighting and location sound with DJI wireless mics."),
     ("Post-production", "Narrative editing, color in Lumetri (white balance, exposure and S-Log3 LUTs), audio mixing and exports per platform, 16:9 and 9:16."),
     ("Motion graphics", "Animated text, lower thirds, overlays, keyframes, masks and tracking in After Effects."),
-    ("AI video", "Generative image and video with Higgsfield and Google Flow, built into the final edit."),
+    ("AI video", "Generative image and video with Higgsfield and Google Flow, plus AI-directed 3D in Blender (MCP), built into the final edit."),
     ("Coordination", "Priorities and deadlines, quality review and training."),
 ]:
     c.setFillColor(INK)
@@ -267,7 +267,7 @@ for title, items in [
     ("Adobe", ["Premiere Pro", "After Effects", "Photoshop", "Illustrator", "Audition", "Media Encoder"]),
     ("Editing", ["CapCut Pro", "Final Cut Pro"]),
     ("Gear", ["Sony FX30", "DJI Osmo", "DJI wireless mics", "Tricaster (REMI)", "NDI", "OBS"]),
-    ("Artificial intelligence", ["Higgsfield", "Google Flow", "ChatGPT", "Claude"]),
+    ("Artificial intelligence", ["Higgsfield", "Google Flow", "ChatGPT", "Claude", "Blender + AI"]),
 ]:
     c.setFillColor(INK)
     c.setFont("Sans-Bold", 8.6)

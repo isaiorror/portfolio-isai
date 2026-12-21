@@ -223,7 +223,7 @@ y -= 4
 y = job(c, "Productor, editor y creador de video con IA (independiente)", "Marcas y agencias  |  sep 2026 – actual", y)
 for parts in [
     [("HUBWELL Logistics: ", True), ("productor y editor de reels 9:16 para Instagram y Facebook en CapCut Pro; cuenta de 15–20 videos al mes entre dos editores.", False)],
-    [("AALATAM", True), (" (agencia de publicidad): preproducción con guion y planeación, y versión del spot ", False), ("creada 100 % con IA", True), (" para el cliente.", False)],
+    [("AALATAM", True), (" (agencia de publicidad): preproducción con guion y planeación, versión del spot ", False), ("creada 100 % con IA,", True), ("y previz 3D y animación de logo en ", False), ("Blender integrando IA.", True)],
     [("Video con IA: ", True), ("secuencia de acción 9:16 con Higgsfield y reel de temporada para ", False), ("La Festa", True), (" en CapCut Pro.", False)],
     [("Reels y videos para artistas independientes: ", True), ("grabados con Sony FX30; edición y postproducción en Premiere y After Effects.", False)],
     [("Tlajtoli 2026", True), (" (CEDSPI, Gobierno de Hidalgo): dirección de transmisión de 90 min con dos cámaras, cápsula institucional y reel.", False)],
@@ -253,7 +253,7 @@ for title, body in [
     ("Rodaje", "Cámara Sony FX30 (S-Log3) y DJI Osmo, iluminación y audio directo con micrófonos inalámbricos DJI."),
     ("Postproducción", "Edición y montaje narrativo, color en Lumetri (balance, exposición y LUT para S-Log3), mezcla de audio y exportación por plataforma, 16:9 y 9:16."),
     ("Motion graphics", "Texto animado, plecas, overlays, keyframes, máscaras y tracking en After Effects."),
-    ("Video con IA", "Imagen y video generativo con Higgsfield y Google Flow, integrado a la edición final."),
+    ("Video con IA", "Imagen y video generativo con Higgsfield y Google Flow, y 3D en Blender dirigido con IA (MCP), integrado a la edición final."),
     ("Coordinación", "Prioridades y fechas de entrega, revisión de calidad y capacitación."),
 ]:
     c.setFillColor(INK)
@@ -267,7 +267,7 @@ for title, items in [
     ("Adobe", ["Premiere Pro", "After Effects", "Photoshop", "Illustrator", "Audition", "Media Encoder"]),
     ("Edición", ["CapCut Pro", "Final Cut Pro"]),
     ("Equipo", ["Sony FX30", "DJI Osmo", "Micrófonos DJI", "Tricaster (REMI)", "NDI", "OBS"]),
-    ("Inteligencia artificial", ["Higgsfield", "Google Flow", "ChatGPT", "Claude"]),
+    ("Inteligencia artificial", ["Higgsfield", "Google Flow", "ChatGPT", "Claude", "Blender + IA"]),
 ]:
     c.setFillColor(INK)
     c.setFont("Sans-Bold", 8.6)
