@@ -4,8 +4,9 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 // Carrusel en órbita: las tarjetas giran sobre un círculo con perspectiva.
 // - Videos propios (src): el del frente se reproduce en silencio; botón para activar sonido.
 // - YouTube (youtube): se muestra la miniatura; al dar play en la del frente se carga el reproductor.
+// - Facebook (facebook: URL del reel): tarjeta con portada de marca; al dar play en la del frente se carga el reproductor de Facebook.
 // Flechas, teclado, clic en una tarjeta o arrastrar para girar. Con "reducir movimiento" no hay giro automático.
-export type OrbitItem = { label: string; sub?: string; src?: string; youtube?: string };
+export type OrbitItem = { label: string; sub?: string; src?: string; youtube?: string; facebook?: string };
 
 const AUTO_MS = 8000; // pausa entre giros
 const GIRO_MS = 3000; // duración de cada giro
@@ -13,7 +14,7 @@ const ease = (x: number) => -(Math.cos(Math.PI * x) - 1) / 2; // seno: arranque 
 
 export function OrbitReel({ items, wide = false, aria, labels }: {
   items: OrbitItem[]; wide?: boolean; aria: string;
-  labels: { open: string; youtube: string; soundOn: string; soundOff: string; prev: string; next: string; play: string };
+  labels: { open: string; youtube: string; facebook: string; soundOn: string; soundOff: string; prev: string; next: string; play: string };
 }) {
   const n = items.length;
   const [turn, setTurn] = useState(0);
@@ -118,7 +119,7 @@ export function OrbitReel({ items, wide = false, aria, labels }: {
       <div className="orbit-ring" aria-hidden="true" />
       {items.map((it, i) => {
         const front = i === active;
-        const key = it.src ?? it.youtube ?? it.label;
+        const key = it.src ?? it.youtube ?? it.facebook ?? it.label;
         return <div key={key} ref={(el) => { cards.current[i] = el; }} className={front ? 'orbit-card is-front' : 'orbit-card'}
           aria-hidden={!front}
           onClick={() => { if (!drag.current?.moved && !front) goTo(i); }}>
@@ -134,6 +135,13 @@ export function OrbitReel({ items, wide = false, aria, labels }: {
               <img src={`https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`} alt="" loading="lazy" draggable={false} />
               {front && <button type="button" className="orbit-play" onClick={() => setYtPlaying(i)} aria-label={`${labels.play}: ${it.label}`}>▶</button>}
             </>)}
+          {it.facebook && !it.src && (front && ytPlaying === i
+            ? <iframe src={`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(it.facebook)}&show_text=false&autoplay=true`} title={it.label}
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; fullscreen" allowFullScreen />
+            : <>
+              <span className="orbit-fb" aria-hidden="true"><b>Reel</b><small>{it.label}</small></span>
+              {front && <button type="button" className="orbit-play" onClick={() => setYtPlaying(i)} aria-label={`${labels.play}: ${it.label}`}>▶</button>}
+            </>)}
           <span className="orbit-num">{String(i + 1).padStart(2, '0')}</span>
         </div>;
       })}
@@ -146,9 +154,10 @@ export function OrbitReel({ items, wide = false, aria, labels }: {
           {item.src && <button type="button" className="orbit-sound" aria-pressed={!muted} onClick={() => setMuted((m) => !m)}>♪ {muted ? labels.soundOn : labels.soundOff}</button>}
           {item.src && <a href={item.src} target="_blank" rel="noreferrer">{labels.open}</a>}
           {item.youtube && <a href={`https://www.youtube.com/watch?v=${item.youtube}`} target="_blank" rel="noreferrer">{labels.youtube}</a>}
+          {item.facebook && <a href={item.facebook} target="_blank" rel="noreferrer">{labels.facebook}</a>}
         </span>
       </div>
-      <div className="orbit-dots">{items.map((it, i) => <button key={it.src ?? it.youtube ?? it.label} type="button" aria-label={it.label} aria-current={i === active} onClick={() => goTo(i)} />)}</div>
+      <div className="orbit-dots">{items.map((it, i) => <button key={it.src ?? it.youtube ?? it.facebook ?? it.label} type="button" aria-label={it.label} aria-current={i === active} onClick={() => goTo(i)} />)}</div>
       <button type="button" className="orbit-arrow" onClick={() => go(1)} aria-label={labels.next}>→</button>
     </div>
   </div>;
