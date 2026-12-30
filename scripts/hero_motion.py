@@ -27,7 +27,7 @@ WIPE_TXT = "DEL RODAJE AL AIRE"
 
 # (rol en una línea para 16:9, rol en varias líneas para 4:5, herramientas)
 ROLES = [
-    ("EDICIÓN NO LINEAL", ["EDICIÓN", "NO LINEAL"], ["PREMIERE PRO", "CAPCUT PRO", "AUDITION"]),
+    ("EDICIÓN NO LINEAL", ["EDICIÓN", "NO LINEAL"], ["PREMIERE PRO", "AFTER EFFECTS", "CAPCUT PRO", "AUDITION"]),
     ("PRODUCCIÓN EN CAMPO", ["PRODUCCIÓN", "EN CAMPO"], ["SONY FX30", "DJI OSMO", "AUDIO DIRECTO"]),
     ("IA + WORKFLOW", ["IA +", "WORKFLOW"], ["HIGGSFIELD", "GOOGLE FLOW", "CHATGPT · CLAUDE"]),
     ("BROADCAST EN VIVO", ["BROADCAST", "EN VIVO"], ["TRICASTER", "REMI", "NDI · OBS"]),
@@ -40,7 +40,7 @@ TEXTOS_EN = {
     "SUPER_2": "AUDIOVISUAL PRODUCER & DIRECTOR",
     "WIPE_TXT": "FROM SET TO AIR",
     "ROLES": [
-        ("NON-LINEAR EDITING", ["NON-LINEAR", "EDITING"], ["PREMIERE PRO", "CAPCUT PRO", "AUDITION"]),
+        ("NON-LINEAR EDITING", ["NON-LINEAR", "EDITING"], ["PREMIERE PRO", "AFTER EFFECTS", "CAPCUT PRO", "AUDITION"]),
         ("FIELD PRODUCTION", ["FIELD", "PRODUCTION"], ["SONY FX30", "DJI OSMO", "LOCATION SOUND"]),
         ("IA + WORKFLOW", ["IA +", "WORKFLOW"], ["HIGGSFIELD", "GOOGLE FLOW", "CHATGPT · CLAUDE"]),
         ("LIVE BROADCAST", ["LIVE", "BROADCAST"], ["TRICASTER", "REMI", "NDI · OBS"]),
@@ -52,7 +52,7 @@ PREFIJO = "hero"
 FORMATOS = {"16x9": (1920, 1080), "4x5": (1080, 1350)}
 FPS, DUR = 30, 12.0
 
-INK = (10, 16, 32)  # azul marino muy oscuro (#0A1020)
+INK = tuple(int(x) for x in __import__("os").environ.get("HERO_INK", "18,28,54").split(","))  # azul marino (#121C36); HERO_INK="r,g,b" para probar otro
 AZUL = (47, 91, 211)  # #2F5BD3, rellenos y barras
 LILA = (184, 166, 242)  # #B8A6F2, textos de acento sobre fondo oscuro
 MORADO = (107, 63, 184)  # #6B3FB8, detalles (nunca como texto sobre fondo oscuro)
