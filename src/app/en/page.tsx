@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { MotionLeadPortfolio } from '@/components/motion-lead-portfolio';
 import { mlEn } from '@/lib/motion-lead-content';
 import '../capcut/portfolio.css';
+import '../paleta.css';
 
 export const metadata: Metadata = {
   title: 'Isaí Rodríguez Ortega | Motion graphics & video',

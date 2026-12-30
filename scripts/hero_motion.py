@@ -27,11 +27,11 @@ WIPE_TXT = "DEL RODAJE AL AIRE"
 
 # (rol en una línea para 16:9, rol en varias líneas para 4:5, herramientas)
 ROLES = [
-    ("EDICIÓN NO LINEAL", ["EDICIÓN", "NO LINEAL"], ["PREMIERE PRO", "CAPCUT PRO", "AUDITION"]),
-    ("PRODUCCIÓN EN CAMPO", ["PRODUCCIÓN", "EN CAMPO"], ["SONY FX30", "DJI OSMO", "AUDIO DIRECTO"]),
+    ("EDICIÓN NO LINEAL", ["EDICIÓN", "NO LINEAL"], ["PREMIERE PRO", "AFTER EFFECTS", "CAPCUT PRO", "AUDITION"]),
+    ("PRODUCCIÓN EN CAMPO", ["PRODUCCIÓN", "EN CAMPO"], ["SONY FX30", "SIGMA 28-70"]),
     ("IA + WORKFLOW", ["IA +", "WORKFLOW"], ["HIGGSFIELD", "GOOGLE FLOW", "CHATGPT · CLAUDE"]),
     ("BROADCAST EN VIVO", ["BROADCAST", "EN VIVO"], ["TRICASTER", "REMI", "NDI · OBS"]),
-    ("MOTION GRAPHICS", ["MOTION", "GRAPHICS"], ["AFTER EFFECTS", "ILLUSTRATOR", "PYTHON"]),
+    ("MOTION GRAPHICS", ["MOTION", "GRAPHICS"], ["AFTER EFFECTS", "ILLUSTRATOR"]),
 ]
 
 # Textos en inglés (--idioma en). Mismo largo de EYEBROW para que el tecleo empate con el audio.
@@ -40,11 +40,11 @@ TEXTOS_EN = {
     "SUPER_2": "AUDIOVISUAL PRODUCER & DIRECTOR",
     "WIPE_TXT": "FROM SET TO AIR",
     "ROLES": [
-        ("NON-LINEAR EDITING", ["NON-LINEAR", "EDITING"], ["PREMIERE PRO", "CAPCUT PRO", "AUDITION"]),
-        ("FIELD PRODUCTION", ["FIELD", "PRODUCTION"], ["SONY FX30", "DJI OSMO", "LOCATION SOUND"]),
+        ("NON-LINEAR EDITING", ["NON-LINEAR", "EDITING"], ["PREMIERE PRO", "AFTER EFFECTS", "CAPCUT PRO", "AUDITION"]),
+        ("FIELD PRODUCTION", ["FIELD", "PRODUCTION"], ["SONY FX30", "SIGMA 28-70"]),
         ("IA + WORKFLOW", ["IA +", "WORKFLOW"], ["HIGGSFIELD", "GOOGLE FLOW", "CHATGPT · CLAUDE"]),
         ("LIVE BROADCAST", ["LIVE", "BROADCAST"], ["TRICASTER", "REMI", "NDI · OBS"]),
-        ("MOTION GRAPHICS", ["MOTION", "GRAPHICS"], ["AFTER EFFECTS", "ILLUSTRATOR", "PYTHON"]),
+        ("MOTION GRAPHICS", ["MOTION", "GRAPHICS"], ["AFTER EFFECTS", "ILLUSTRATOR"]),
     ],
 }
 PREFIJO = "hero"
@@ -52,8 +52,10 @@ PREFIJO = "hero"
 FORMATOS = {"16x9": (1920, 1080), "4x5": (1080, 1350)}
 FPS, DUR = 30, 12.0
 
-INK = (7, 9, 11)
-NARANJA = (255, 77, 0)
+INK = tuple(int(x) for x in __import__("os").environ.get("HERO_INK", "18,28,54").split(","))  # azul marino (#121C36); HERO_INK="r,g,b" para probar otro
+AZUL = (47, 91, 211)  # #2F5BD3, rellenos y barras
+LILA = (184, 166, 242)  # #B8A6F2, textos de acento sobre fondo oscuro
+MORADO = (107, 63, 184)  # #6B3FB8, detalles (nunca como texto sobre fondo oscuro)
 PAPEL = (243, 241, 235)
 GRIS = (150, 154, 160)
 
@@ -156,7 +158,7 @@ def fondo(W, H):
     base[rejilla] += 255 * 0.045
     # brillo naranja muy tenue arriba a la derecha
     r = np.sqrt(((xx - W * 0.85) / W) ** 2 + ((yy - H * 0.1) / H) ** 2)
-    base += np.array(NARANJA, np.float32)[None, None, :] * (0.07 * np.clip(1 - r * 1.6, 0, 1) ** 2)[..., None]
+    base += np.array(MORADO, np.float32)[None, None, :] * (0.16 * np.clip(1 - r * 1.6, 0, 1) ** 2)[..., None]
     # viñeta
     v = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
     base *= (1 - 0.45 * np.clip(v - 0.55, 0, 1))[..., None]
@@ -219,7 +221,7 @@ def hud(img, d, t, W, H, L):
     y = top + lado + int(H * 0.018)
     blink = 1.0 if (t % 1.0) < 0.6 else 0.25
     r = fm.size * 0.32
-    d.ellipse([mx + 4, y + fm.size * 0.35 - r, mx + 4 + 2 * r, y + fm.size * 0.35 + r], fill=rgba(NARANJA, al * blink))
+    d.ellipse([mx + 4, y + fm.size * 0.35 - r, mx + 4 + 2 * r, y + fm.size * 0.35 + r], fill=rgba(LILA, al * blink))
     d.text((mx + 4 + 2 * r + fm.size * 0.6, y - 2), "REC", font=fm, fill=rgba(PAPEL, al * 0.8))
     tw = fm.getlength(tc)
     d.text((W - mx - 4 - tw, y - 2), tc, font=fm, fill=rgba(PAPEL, al * 0.8))
@@ -239,10 +241,10 @@ def bloque_nombre(img, d, t, W, H, L):
     ae = 1 - prog(t, 3.35, 0.3)
     if n > 0 and ae > 0:
         txt = EYEBROW[:n]
-        d.text((mx, y - f_mono.size * 2.1), txt, font=f_mono, fill=rgba(NARANJA, ae))
+        d.text((mx, y - f_mono.size * 2.1), txt, font=f_mono, fill=rgba(LILA, ae))
         if (t % 0.5) < 0.3 or n < len(EYEBROW):
             cx = mx + f_mono.getlength(txt) + 6
-            d.rectangle([cx, y - f_mono.size * 2.1 + 3, cx + f_mono.size * 0.55, y - f_mono.size * 0.9], fill=rgba(NARANJA, ae))
+            d.rectangle([cx, y - f_mono.size * 2.1 + 3, cx + f_mono.size * 0.55, y - f_mono.size * 0.9], fill=rgba(LILA, ae))
     # líneas del nombre
     lineas = L["nombre_lineas"]
     yy = y
@@ -250,14 +252,14 @@ def bloque_nombre(img, d, t, W, H, L):
         ultima = k == len(lineas) - 1
         f = fuente(F_BLACK, int(tam * (0.42 if ultima else 1.0)))
         trk = int(f.size * 0.22) if ultima else -int(f.size * 0.02)
-        col = NARANJA if ultima else PAPEL
+        col = LILA if ultima else PAPEL
         lh = texto_mascara(img, linea, f, mx, yy, t, 0.75 + k * 0.12, 0.028, 0.75, col,
                            salida=3.35 + k * 0.05, tracking=trk)
         yy += int(lh * (0.86 if not ultima else 1.0))
     # barra naranja que crece bajo el nombre
     b = out_expo(prog(t, 1.25, 0.8)) * (1 - in_out_cubic(prog(t, 3.3, 0.45)))
     bw = (W - 2 * mx) * (0.5 if not L["vert"] else 0.75) * b
-    caja(d, mx, yy + 14, mx + bw, yy + 14 + max(4, H // 220), NARANJA)
+    caja(d, mx, yy + 14, mx + bw, yy + 14 + max(4, H // 220), AZUL)
     # lema
     f_lema = fuente(F_REG, int(tam * (0.2 if not L["vert"] else 0.19)))
     al = prog(t, 1.5, 0.5) * (1 - prog(t, 3.3, 0.3))
@@ -280,7 +282,7 @@ def lower_third(img, d, t, W, H, L):
     w2 = int(f2.getlength(SUPER_2) + f2.size * 2.4)
     e = out_expo(p)
     # tab naranja de acento
-    caja(d, mx, y, mx + int(f1.size * 0.28), y + h1 + h2, NARANJA, min(1, p * 4))
+    caja(d, mx, y, mx + int(f1.size * 0.28), y + h1 + h2, MORADO, min(1, p * 4))
     x0 = mx + int(f1.size * 0.28)
     caja(d, x0, y, x0 + w1 * e, y + h1, PAPEL)
     e2 = out_expo(prog(t, 3.85, 0.7))
@@ -326,11 +328,11 @@ def roles(img, d, t, W, H, L):
         a_num = prog(t, ini, 0.25) * (1 if sal is None else 1 - prog(t, sal, 0.25))
         if a_num > 0:
             num = f"{i + 1:02d} / {len(ROLES):02d}"
-            d.text((mx, y0 - f_num.size * 2.2), num, font=f_num, fill=rgba(NARANJA, a_num))
+            d.text((mx, y0 - f_num.size * 2.2), num, font=f_num, fill=rgba(LILA, a_num))
             sx = mx + f_num.getlength(num) + f_num.size * 1.2
             for k in range(len(ROLES)):
                 seg = f_num.size * 1.6
-                col = NARANJA if k <= i else PAPEL
+                col = LILA if k <= i else PAPEL
                 caja(d, sx + k * (seg + 6), y0 - f_num.size * 1.55, sx + k * (seg + 6) + seg,
                      y0 - f_num.size * 1.55 + 3, col, a_num * (1 if k <= i else 0.25))
         # texto del rol
@@ -338,11 +340,11 @@ def roles(img, d, t, W, H, L):
         yy = y0
         for k, ln in enumerate(lineas):
             lh = texto_mascara(img, ln, f_rol, mx - tam * 0.04, yy, t, ini + k * 0.07, 0.022, 0.6,
-                               PAPEL if k == 0 else (NARANJA if L["vert"] else PAPEL), salida=sal, tracking=-int(tam * 0.02))
+                               PAPEL if k == 0 else (LILA if L["vert"] else PAPEL), salida=sal, tracking=-int(tam * 0.02))
             yy += int(lh * 0.88)
         # subrayado
         b = out_expo(prog(t, ini + 0.15, 0.6)) * (1 if sal is None else 1 - in_out_cubic(prog(t, sal, 0.3)))
-        caja(d, mx, yy + 10, mx + (W - 2 * mx) * 0.18 * b, yy + 10 + max(4, H // 220), NARANJA)
+        caja(d, mx, yy + 10, mx + (W - 2 * mx) * 0.18 * b, yy + 10 + max(4, H // 220), AZUL)
         # chips de herramientas
         cx = mx
         cy = yy + 10 + int(H * 0.045)
@@ -373,7 +375,7 @@ def pista(img, d, t, W, H, L):
         1: [(0.0, 0.18), (0.19, 0.41), (0.42, 0.63), (0.64, 0.82), (0.83, 1.0)],
         2: [(0.0, 0.39), (0.4, 0.71), (0.72, 1.0)],
     }
-    colores = {0: NARANJA, 1: (82, 88, 98), 2: (40, 120, 110)}
+    colores = {0: AZUL, 1: (58, 70, 100), 2: MORADO}
     for k, nombre in enumerate(pistas):
         ya = y0 + k * th
         a = prog(t, 0.5 + k * 0.08, 0.4)
@@ -393,13 +395,13 @@ def pista(img, d, t, W, H, L):
                 for s in range(1, n):
                     xx = cx0 + s * 4
                     amp = (th * 0.32) * abs(math.sin(xx * 0.09) * math.sin(xx * 0.023 + j))
-                    d.line([(xx, mid - amp), (xx, mid + amp)], fill=rgba((170, 240, 225), 0.6 * a), width=1)
+                    d.line([(xx, mid - amp), (xx, mid + amp)], fill=rgba(LILA, 0.6 * a), width=1)
     # playhead
     ph = prog(t, 1.2, DUR - 1.2)
     px = tx0 + (tx1 - tx0) * ph
     if t > 1.2:
-        d.rectangle([px - 1, y0 - 6, px + 1, y1], fill=rgba(NARANJA))
-        d.polygon([(px - 7, y0 - 14), (px + 7, y0 - 14), (px, y0 - 4)], fill=rgba(NARANJA))
+        d.rectangle([px - 1, y0 - 6, px + 1, y1], fill=rgba(LILA))
+        d.polygon([(px - 7, y0 - 14), (px + 7, y0 - 14), (px, y0 - 4)], fill=rgba(LILA))
     # medidores de audio (sinusoides con ciclos enteros por loop: loop sin saltos)
     mx0 = x1 - meter_w
     for c in range(2):
@@ -412,7 +414,7 @@ def pista(img, d, t, W, H, L):
             sy1 = y1 - s * (h / segs)
             sy0 = sy1 - h / segs + 2
             on = s / segs < nivel
-            col = NARANJA if s >= segs * 0.8 else ((255, 190, 60) if s >= segs * 0.6 else (60, 200, 140))
+            col = LILA if s >= segs * 0.8 else ((140, 110, 230) if s >= segs * 0.6 else AZUL)
             caja(d, bx, sy0, bx + bw, sy1, col if on else (255, 255, 255), 0.9 if on else 0.06)
 
 
@@ -437,7 +439,7 @@ def frame(t, W, H, L, bg):
         m = mascara_wipe(W, H, lead, incl) - mascara_wipe(W, H, trail, incl)
         m = np.clip(m, 0, 1)
         if m.max() > 0:
-            capa = Image.new("RGBA", (W, H), rgba(NARANJA))
+            capa = Image.new("RGBA", (W, H), rgba(LILA))
             dc = ImageDraw.Draw(capa)
             fw = fuente(F_BLACK, ajustar(F_BLACK, WIPE_TXT, W * 0.8, int(H * 0.11)))
             tw = fw.getlength(WIPE_TXT)
