@@ -135,7 +135,7 @@ export function OrbitReel({ items, wide = false, aria, labels }: {
               <img src={`https://i.ytimg.com/vi/${it.youtube}/hqdefault.jpg`} alt="" loading="lazy" draggable={false} />
               {front && <button type="button" className="orbit-play" onClick={() => setYtPlaying(i)} aria-label={`${labels.play}: ${it.label}`}>▶</button>}
             </>)}
-          {it.facebook && (front && ytPlaying === i
+          {it.facebook && !it.src && (front && ytPlaying === i
             ? <iframe src={`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(it.facebook)}&show_text=false&autoplay=true`} title={it.label}
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; fullscreen" allowFullScreen />
             : <>
