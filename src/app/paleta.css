@@ -1,0 +1,39 @@
+/* Paleta azul, lila y morado para /es y /en (dic 2026). Combina con el CV.
+   Azul #2F5BD3 = botones y rellenos · Lila #B8A6F2 = textos de acento sobre fondo oscuro
+   Morado #6B3FB8 = detalles y rellenos con texto blanco (nunca texto morado sobre fondo oscuro).
+   Solo afecta a .ml-portfolio, así /capcut se queda igual. */
+.ml-portfolio{
+  --ink:#0A1020; --panel:#0F1B33; --paper:#F2F1F8; --line:rgba(184,166,242,.16);
+  --azul:#2F5BD3; --azul-hover:#4470E6; --lila:#B8A6F2; --morado:#6B3FB8;
+  --orange:var(--lila); /* acentos de texto heredados */
+  --orbit-rgb:184,166,242;
+  background:var(--ink);
+}
+.ml-portfolio ::selection{background:var(--morado);color:#fff}
+
+/* Fondos */
+.ml-portfolio .ml-hero,.ml-portfolio .hero-motion,.ml-portfolio .hero-motion video{background:var(--ink)}
+.ml-portfolio .ml-lead{background:#0C1428}
+.ml-portfolio .ml-stats{background:var(--panel)}
+.ml-portfolio .contact-section{background:#080D1A}
+.ml-portfolio .orbit-card,.ml-portfolio .ml-yt-frame{background:#16223D}
+.ml-portfolio .site-header{background:rgba(10,16,32,.85)}
+.ml-portfolio .section{border-top-color:rgba(184,166,242,.1)}
+
+/* Botones: azul con texto blanco */
+.ml-portfolio .edit-cv,.ml-portfolio .button.primary{background:var(--azul);color:#fff}
+.ml-portfolio .edit-cv:hover,.ml-portfolio .button.primary:hover{background:var(--azul-hover)}
+
+/* Carrusel */
+.ml-portfolio .orbit-stage{background:radial-gradient(ellipse 60% 45% at 50% 55%,rgba(107,63,184,.22),transparent 70%)}
+.ml-portfolio .orbit-ring{border-color:rgba(184,166,242,.35);box-shadow:0 0 40px rgba(107,63,184,.18) inset}
+.ml-portfolio .orbit-card.is-front .orbit-num{background:var(--morado);color:#fff}
+.ml-portfolio .orbit-play{background:var(--azul);color:#fff}
+.ml-portfolio .orbit-dots button[aria-current="true"]{background:var(--lila)}
+
+/* Cifras animadas */
+.ml-portfolio .ml-stats-line{background:var(--azul)}
+.ml-portfolio .ml-stats-index i{background:var(--morado)}
+
+/* Herramientas */
+.ml-portfolio .tool-chip-tip{border-left-color:var(--morado)}
